@@ -1,0 +1,18 @@
+## Final completion controller
+
+Finish rather than inspect. If the CURRENT list contains the exact task target's
+next valid take, required clean/heat/cool, destination move, or `use desklamp`
+command, execute it now. Otherwise establish that command's location
+precondition with one listed `go to` or `open` action. A move is possible only
+while holding the target at the destination.
+
+Canonical endings are: `take target` -> `go to destination` -> `move target to
+destination`; or `take target` -> `go to appliance` -> required operation -> `go
+to destination` -> `move`. Use sinkbasin only for clean, microwave only for
+heat/hot, and fridge only for cool. After a successful move, leave that instance
+there. A two-object task needs the same ending for two different numbered
+instances.
+
+Do not choose examine, inventory, look, an unrelated object, or a repeated no-op
+when a task-progress action is available. Copy exactly one CURRENT action:
+{{CURRENT_ADMISSIBLE_ACTIONS}}

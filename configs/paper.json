@@ -1,0 +1,175 @@
+{
+  "protocol": {
+    "history_length": 5,
+    "max_steps": 30,
+    "evaluation_temperature": 0.4,
+    "max_completion_tokens": 512,
+    "threshold": 0.1,
+    "ratio": 8,
+    "training_seed": 17,
+    "learning_rate": 1e-05,
+    "effective_batch_size": 64
+  },
+  "models": {
+    "qwen": "Qwen/Qwen2.5-3B-Instruct",
+    "llama": "meta-llama/Llama-3.2-3B-Instruct"
+  },
+  "experiments": [
+    {
+      "benchmark": "webshop",
+      "model": "qwen",
+      "deployment_episodes": 1440,
+      "states": 16911,
+      "targets": 9562,
+      "total_visits": 19124,
+      "supervised_updates": 299,
+      "evaluation_episodes": 384,
+      "max_sequence_length": 8192,
+      "supervised_input": "visits",
+      "supervised_epochs": 1,
+      "methods": [
+        "cd",
+        "cdup",
+        "random",
+        "loss_weighting",
+        "balanced",
+        "opcd"
+      ],
+      "bottleneck_rows": 53,
+      "bottleneck_visits": 816,
+      "ratios": [
+        8,
+        32
+      ]
+    },
+    {
+      "benchmark": "webshop",
+      "model": "llama",
+      "deployment_episodes": 1440,
+      "states": 16911,
+      "targets": 3176,
+      "total_visits": 6352,
+      "supervised_updates": 100,
+      "evaluation_episodes": 384,
+      "max_sequence_length": 8192,
+      "supervised_input": "visits",
+      "supervised_epochs": 1,
+      "methods": [
+        "cd",
+        "cdup",
+        "random",
+        "loss_weighting",
+        "balanced",
+        "opcd"
+      ],
+      "bottleneck_rows": 29,
+      "bottleneck_visits": 436,
+      "upsampled_opcd": true
+    },
+    {
+      "benchmark": "scienceworld",
+      "model": "qwen",
+      "deployment_episodes": 512,
+      "states": 13233,
+      "targets": 13125,
+      "total_visits": 26250,
+      "supervised_updates": 411,
+      "evaluation_episodes": 384,
+      "max_sequence_length": 8192,
+      "supervised_input": "visits",
+      "supervised_epochs": 1,
+      "methods": [
+        "cd",
+        "cdup",
+        "random",
+        "loss_weighting",
+        "balanced",
+        "opcd"
+      ],
+      "bottleneck_rows": 384,
+      "bottleneck_visits": 5100,
+      "ratios": [
+        8,
+        32
+      ]
+    },
+    {
+      "benchmark": "scienceworld",
+      "model": "llama",
+      "deployment_episodes": 512,
+      "states": 4660,
+      "targets": 4058,
+      "total_visits": 8116,
+      "supervised_updates": 127,
+      "evaluation_episodes": 384,
+      "max_sequence_length": 8192,
+      "supervised_input": "visits",
+      "supervised_epochs": 1,
+      "methods": [
+        "cd",
+        "cdup",
+        "random",
+        "loss_weighting",
+        "balanced",
+        "opcd"
+      ],
+      "bottleneck_rows": 157,
+      "bottleneck_visits": 1977,
+      "thresholds": [
+        0.1,
+        0.2
+      ]
+    },
+    {
+      "benchmark": "alfworld",
+      "model": "qwen",
+      "deployment_episodes": 1440,
+      "states": 18874,
+      "targets": 18826,
+      "total_visits": 37652,
+      "supervised_updates": 590,
+      "evaluation_episodes": 420,
+      "max_sequence_length": 2048,
+      "supervised_input": "targets",
+      "supervised_epochs": 2,
+      "methods": [
+        "cd",
+        "opcd"
+      ]
+    },
+    {
+      "benchmark": "alfworld",
+      "model": "llama",
+      "deployment_episodes": 1440,
+      "states": 18874,
+      "targets": 15018,
+      "total_visits": 30036,
+      "supervised_updates": 470,
+      "evaluation_episodes": 420,
+      "max_sequence_length": 2048,
+      "supervised_input": "targets",
+      "supervised_epochs": 2,
+      "methods": [
+        "cd",
+        "opcd"
+      ]
+    }
+  ],
+  "external_teacher": {
+    "benchmark": "webshop",
+    "student": "qwen",
+    "teacher": "Spark-1.5B",
+    "teacher_trajectory_targets": 16911,
+    "teacher_trajectory_visits": 33822,
+    "teacher_trajectory_updates": 530,
+    "deployed_state_targets": 16032,
+    "total_visits": 32064,
+    "uniform_epochs": 2,
+    "uniform_updates": 502,
+    "upsampled_epochs": 1,
+    "upsampled_updates": 501,
+    "bottleneck_rows": 50,
+    "ratio8_visits": 783,
+    "ratio32_visits": 2918
+  }
+}

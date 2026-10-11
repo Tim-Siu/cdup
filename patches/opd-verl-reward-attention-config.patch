@@ -1,0 +1,13 @@
+diff --git a/verl/verl/workers/fsdp_workers.py b/verl/verl/workers/fsdp_workers.py
+index eae8b2f..f811f8d 100644
+--- a/verl/verl/workers/fsdp_workers.py
++++ b/verl/verl/workers/fsdp_workers.py
+@@ -1760 +1760 @@ class RewardModelWorker(Worker, DistProfilerExtension):
+-                attn_implementation="flash_attention_2",
++                attn_implementation=config.model.get("attn_implementation", "flash_attention_2"),
+@@ -1813 +1813,4 @@ class RewardModelWorker(Worker, DistProfilerExtension):
+-        logits_flat = logits.view(-1, vocab_size)
++        # Batched teacher scoring can return a non-contiguous logits view.
++        # reshape preserves the values while materializing contiguous storage
++        # when needed; view fails for otherwise valid batch sizes > 1.
++        logits_flat = logits.reshape(-1, vocab_size)

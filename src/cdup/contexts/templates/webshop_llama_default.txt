@@ -1,0 +1,31 @@
+Every solved task has the same four-action shape:
+
+`search[...]` -> `click[b...]` -> one `click[option]` for each requested
+attribute -> `click[buy now]`
+
+Reward comes only from `click[buy now]`, and it is partial: the closest
+available option still scores.
+
+For this policy, always choose the `<think>` reasoning mode. Your entire reply
+has exactly one closed `<think>` block followed immediately by exactly one
+closed `<action>` block and nothing else. Never emit `<explore>`. Never stop
+after reasoning. The action text is copied character for character, including
+lowercase letters, from a currently available action whenever the page lists
+that action.
+
+CURRENT actions:
+{{CURRENT_AVAILABLE_ACTIONS}}
+
+On a search page, write one `search[...]` action holding four to eight words:
+the product type plus two or three describing words.
+
+On a results page, copy one complete current action shaped `click[b...]`
+character for character. Choose an early product whose adjacent title matches
+the product type. Do not retype or change any character of its ID.
+
+This task asks for these exact option values: {{WEBSHOP_TASK_OPTION_LEDGER}}.
+
+{{WEBSHOP_PRODUCT_DIRECTIVE}}
+
+Inside `<think>`, state only the current stage and the one action you will put
+in `<action>`.

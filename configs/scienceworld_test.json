@@ -1,0 +1,1230 @@
+{
+  "benchmark": "sciworld",
+  "env_step_limit": 100,
+  "episodes": [
+    {
+      "episode_key": "find-animal:v233",
+      "initial_score": 8,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find a(n) animal. First, focus on the thing. Then, move it to the purple box in the bedroom.",
+      "task_index": 5,
+      "task_name": "find-animal",
+      "variation": 233
+    },
+    {
+      "episode_key": "find-animal:v237",
+      "initial_score": 8,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find a(n) animal. First, focus on the thing. Then, move it to the orange box in the workshop.",
+      "task_index": 5,
+      "task_name": "find-animal",
+      "variation": 237
+    },
+    {
+      "episode_key": "find-animal:v239",
+      "initial_score": 17,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find a(n) animal. First, focus on the thing. Then, move it to the purple box in the workshop.",
+      "task_index": 5,
+      "task_name": "find-animal",
+      "variation": 239
+    },
+    {
+      "episode_key": "find-animal:v241",
+      "initial_score": 8,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find a(n) animal. First, focus on the thing. Then, move it to the green box in the kitchen.",
+      "task_index": 5,
+      "task_name": "find-animal",
+      "variation": 241
+    },
+    {
+      "episode_key": "find-animal:v246",
+      "initial_score": 8,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find a(n) animal. First, focus on the thing. Then, move it to the red box in the bathroom.",
+      "task_index": 5,
+      "task_name": "find-animal",
+      "variation": 246
+    },
+    {
+      "episode_key": "find-animal:v248",
+      "initial_score": 8,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find a(n) animal. First, focus on the thing. Then, move it to the blue box in the bathroom.",
+      "task_index": 5,
+      "task_name": "find-animal",
+      "variation": 248
+    },
+    {
+      "episode_key": "find-animal:v253",
+      "initial_score": 8,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find a(n) animal. First, focus on the thing. Then, move it to the green box in the living room.",
+      "task_index": 5,
+      "task_name": "find-animal",
+      "variation": 253
+    },
+    {
+      "episode_key": "find-animal:v255",
+      "initial_score": 8,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find a(n) animal. First, focus on the thing. Then, move it to the orange box in the living room.",
+      "task_index": 5,
+      "task_name": "find-animal",
+      "variation": 255
+    },
+    {
+      "episode_key": "find-animal:v256",
+      "initial_score": 8,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find a(n) animal. First, focus on the thing. Then, move it to the yellow box in the living room.",
+      "task_index": 5,
+      "task_name": "find-animal",
+      "variation": 256
+    },
+    {
+      "episode_key": "find-animal:v267",
+      "initial_score": 17,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find a(n) animal. First, focus on the thing. Then, move it to the orange box in the workshop.",
+      "task_index": 5,
+      "task_name": "find-animal",
+      "variation": 267
+    },
+    {
+      "episode_key": "find-animal:v268",
+      "initial_score": 8,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find a(n) animal. First, focus on the thing. Then, move it to the yellow box in the workshop.",
+      "task_index": 5,
+      "task_name": "find-animal",
+      "variation": 268
+    },
+    {
+      "episode_key": "find-animal:v270",
+      "initial_score": 8,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find a(n) animal. First, focus on the thing. Then, move it to the red box in the kitchen.",
+      "task_index": 5,
+      "task_name": "find-animal",
+      "variation": 270
+    },
+    {
+      "episode_key": "find-animal:v271",
+      "initial_score": 8,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find a(n) animal. First, focus on the thing. Then, move it to the green box in the kitchen.",
+      "task_index": 5,
+      "task_name": "find-animal",
+      "variation": 271
+    },
+    {
+      "episode_key": "find-animal:v275",
+      "initial_score": 8,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find a(n) animal. First, focus on the thing. Then, move it to the purple box in the kitchen.",
+      "task_index": 5,
+      "task_name": "find-animal",
+      "variation": 275
+    },
+    {
+      "episode_key": "find-animal:v276",
+      "initial_score": 8,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find a(n) animal. First, focus on the thing. Then, move it to the red box in the bathroom.",
+      "task_index": 5,
+      "task_name": "find-animal",
+      "variation": 276
+    },
+    {
+      "episode_key": "find-animal:v279",
+      "initial_score": 8,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find a(n) animal. First, focus on the thing. Then, move it to the orange box in the bathroom.",
+      "task_index": 5,
+      "task_name": "find-animal",
+      "variation": 279
+    },
+    {
+      "episode_key": "find-animal:v280",
+      "initial_score": 8,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find a(n) animal. First, focus on the thing. Then, move it to the yellow box in the bathroom.",
+      "task_index": 5,
+      "task_name": "find-animal",
+      "variation": 280
+    },
+    {
+      "episode_key": "find-animal:v284",
+      "initial_score": 8,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find a(n) animal. First, focus on the thing. Then, move it to the blue box in the living room.",
+      "task_index": 5,
+      "task_name": "find-animal",
+      "variation": 284
+    },
+    {
+      "episode_key": "find-animal:v287",
+      "initial_score": 8,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find a(n) animal. First, focus on the thing. Then, move it to the purple box in the living room.",
+      "task_index": 5,
+      "task_name": "find-animal",
+      "variation": 287
+    },
+    {
+      "episode_key": "find-animal:v298",
+      "initial_score": 8,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find a(n) animal. First, focus on the thing. Then, move it to the yellow box in the workshop.",
+      "task_index": 5,
+      "task_name": "find-animal",
+      "variation": 298
+    },
+    {
+      "episode_key": "find-living-thing:v227",
+      "initial_score": 8,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find a(n) living thing. First, focus on the thing. Then, move it to the purple box in the living room.",
+      "task_index": 6,
+      "task_name": "find-living-thing",
+      "variation": 227
+    },
+    {
+      "episode_key": "find-living-thing:v230",
+      "initial_score": 8,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find a(n) living thing. First, focus on the thing. Then, move it to the blue box in the bedroom.",
+      "task_index": 6,
+      "task_name": "find-living-thing",
+      "variation": 230
+    },
+    {
+      "episode_key": "find-living-thing:v231",
+      "initial_score": 8,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find a(n) living thing. First, focus on the thing. Then, move it to the orange box in the bedroom.",
+      "task_index": 6,
+      "task_name": "find-living-thing",
+      "variation": 231
+    },
+    {
+      "episode_key": "find-living-thing:v235",
+      "initial_score": 17,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find a(n) living thing. First, focus on the thing. Then, move it to the green box in the workshop.",
+      "task_index": 6,
+      "task_name": "find-living-thing",
+      "variation": 235
+    },
+    {
+      "episode_key": "find-living-thing:v241",
+      "initial_score": 8,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find a(n) living thing. First, focus on the thing. Then, move it to the green box in the kitchen.",
+      "task_index": 6,
+      "task_name": "find-living-thing",
+      "variation": 241
+    },
+    {
+      "episode_key": "find-living-thing:v243",
+      "initial_score": 17,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find a(n) living thing. First, focus on the thing. Then, move it to the orange box in the kitchen.",
+      "task_index": 6,
+      "task_name": "find-living-thing",
+      "variation": 243
+    },
+    {
+      "episode_key": "find-living-thing:v247",
+      "initial_score": 8,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find a(n) living thing. First, focus on the thing. Then, move it to the green box in the bathroom.",
+      "task_index": 6,
+      "task_name": "find-living-thing",
+      "variation": 247
+    },
+    {
+      "episode_key": "find-living-thing:v248",
+      "initial_score": 8,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find a(n) living thing. First, focus on the thing. Then, move it to the blue box in the bathroom.",
+      "task_index": 6,
+      "task_name": "find-living-thing",
+      "variation": 248
+    },
+    {
+      "episode_key": "find-living-thing:v250",
+      "initial_score": 8,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find a(n) living thing. First, focus on the thing. Then, move it to the yellow box in the bathroom.",
+      "task_index": 6,
+      "task_name": "find-living-thing",
+      "variation": 250
+    },
+    {
+      "episode_key": "find-living-thing:v252",
+      "initial_score": 8,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find a(n) living thing. First, focus on the thing. Then, move it to the red box in the living room.",
+      "task_index": 6,
+      "task_name": "find-living-thing",
+      "variation": 252
+    },
+    {
+      "episode_key": "find-living-thing:v269",
+      "initial_score": 8,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find a(n) living thing. First, focus on the thing. Then, move it to the purple box in the workshop.",
+      "task_index": 6,
+      "task_name": "find-living-thing",
+      "variation": 269
+    },
+    {
+      "episode_key": "find-living-thing:v270",
+      "initial_score": 8,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find a(n) living thing. First, focus on the thing. Then, move it to the red box in the kitchen.",
+      "task_index": 6,
+      "task_name": "find-living-thing",
+      "variation": 270
+    },
+    {
+      "episode_key": "find-living-thing:v278",
+      "initial_score": 8,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find a(n) living thing. First, focus on the thing. Then, move it to the blue box in the bathroom.",
+      "task_index": 6,
+      "task_name": "find-living-thing",
+      "variation": 278
+    },
+    {
+      "episode_key": "find-living-thing:v282",
+      "initial_score": 8,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find a(n) living thing. First, focus on the thing. Then, move it to the red box in the living room.",
+      "task_index": 6,
+      "task_name": "find-living-thing",
+      "variation": 282
+    },
+    {
+      "episode_key": "find-living-thing:v283",
+      "initial_score": 8,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find a(n) living thing. First, focus on the thing. Then, move it to the green box in the living room.",
+      "task_index": 6,
+      "task_name": "find-living-thing",
+      "variation": 283
+    },
+    {
+      "episode_key": "find-living-thing:v284",
+      "initial_score": 8,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find a(n) living thing. First, focus on the thing. Then, move it to the blue box in the living room.",
+      "task_index": 6,
+      "task_name": "find-living-thing",
+      "variation": 284
+    },
+    {
+      "episode_key": "find-living-thing:v287",
+      "initial_score": 8,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find a(n) living thing. First, focus on the thing. Then, move it to the purple box in the living room.",
+      "task_index": 6,
+      "task_name": "find-living-thing",
+      "variation": 287
+    },
+    {
+      "episode_key": "find-living-thing:v294",
+      "initial_score": 8,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find a(n) living thing. First, focus on the thing. Then, move it to the red box in the workshop.",
+      "task_index": 6,
+      "task_name": "find-living-thing",
+      "variation": 294
+    },
+    {
+      "episode_key": "find-living-thing:v295",
+      "initial_score": 8,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find a(n) living thing. First, focus on the thing. Then, move it to the green box in the workshop.",
+      "task_index": 6,
+      "task_name": "find-living-thing",
+      "variation": 295
+    },
+    {
+      "episode_key": "find-living-thing:v297",
+      "initial_score": 8,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find a(n) living thing. First, focus on the thing. Then, move it to the orange box in the workshop.",
+      "task_index": 6,
+      "task_name": "find-living-thing",
+      "variation": 297
+    },
+    {
+      "episode_key": "find-non-living-thing:v225",
+      "initial_score": 8,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find a(n) non-living thing. First, focus on the thing. Then, move it to the orange box in the living room.",
+      "task_index": 7,
+      "task_name": "find-non-living-thing",
+      "variation": 225
+    },
+    {
+      "episode_key": "find-non-living-thing:v227",
+      "initial_score": 8,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find a(n) non-living thing. First, focus on the thing. Then, move it to the purple box in the living room.",
+      "task_index": 7,
+      "task_name": "find-non-living-thing",
+      "variation": 227
+    },
+    {
+      "episode_key": "find-non-living-thing:v232",
+      "initial_score": 8,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find a(n) non-living thing. First, focus on the thing. Then, move it to the yellow box in the bedroom.",
+      "task_index": 7,
+      "task_name": "find-non-living-thing",
+      "variation": 232
+    },
+    {
+      "episode_key": "find-non-living-thing:v239",
+      "initial_score": 17,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find a(n) non-living thing. First, focus on the thing. Then, move it to the purple box in the workshop.",
+      "task_index": 7,
+      "task_name": "find-non-living-thing",
+      "variation": 239
+    },
+    {
+      "episode_key": "find-non-living-thing:v240",
+      "initial_score": 8,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find a(n) non-living thing. First, focus on the thing. Then, move it to the red box in the kitchen.",
+      "task_index": 7,
+      "task_name": "find-non-living-thing",
+      "variation": 240
+    },
+    {
+      "episode_key": "find-non-living-thing:v243",
+      "initial_score": 17,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find a(n) non-living thing. First, focus on the thing. Then, move it to the orange box in the kitchen.",
+      "task_index": 7,
+      "task_name": "find-non-living-thing",
+      "variation": 243
+    },
+    {
+      "episode_key": "find-non-living-thing:v247",
+      "initial_score": 8,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find a(n) non-living thing. First, focus on the thing. Then, move it to the green box in the bathroom.",
+      "task_index": 7,
+      "task_name": "find-non-living-thing",
+      "variation": 247
+    },
+    {
+      "episode_key": "find-non-living-thing:v249",
+      "initial_score": 8,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find a(n) non-living thing. First, focus on the thing. Then, move it to the orange box in the bathroom.",
+      "task_index": 7,
+      "task_name": "find-non-living-thing",
+      "variation": 249
+    },
+    {
+      "episode_key": "find-non-living-thing:v254",
+      "initial_score": 8,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find a(n) non-living thing. First, focus on the thing. Then, move it to the blue box in the living room.",
+      "task_index": 7,
+      "task_name": "find-non-living-thing",
+      "variation": 254
+    },
+    {
+      "episode_key": "find-non-living-thing:v256",
+      "initial_score": 8,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find a(n) non-living thing. First, focus on the thing. Then, move it to the yellow box in the living room.",
+      "task_index": 7,
+      "task_name": "find-non-living-thing",
+      "variation": 256
+    },
+    {
+      "episode_key": "find-non-living-thing:v257",
+      "initial_score": 8,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find a(n) non-living thing. First, focus on the thing. Then, move it to the purple box in the living room.",
+      "task_index": 7,
+      "task_name": "find-non-living-thing",
+      "variation": 257
+    },
+    {
+      "episode_key": "find-non-living-thing:v262",
+      "initial_score": 8,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find a(n) non-living thing. First, focus on the thing. Then, move it to the yellow box in the bedroom.",
+      "task_index": 7,
+      "task_name": "find-non-living-thing",
+      "variation": 262
+    },
+    {
+      "episode_key": "find-non-living-thing:v264",
+      "initial_score": 17,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find a(n) non-living thing. First, focus on the thing. Then, move it to the red box in the workshop.",
+      "task_index": 7,
+      "task_name": "find-non-living-thing",
+      "variation": 264
+    },
+    {
+      "episode_key": "find-non-living-thing:v265",
+      "initial_score": 8,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find a(n) non-living thing. First, focus on the thing. Then, move it to the green box in the workshop.",
+      "task_index": 7,
+      "task_name": "find-non-living-thing",
+      "variation": 265
+    },
+    {
+      "episode_key": "find-non-living-thing:v273",
+      "initial_score": 8,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find a(n) non-living thing. First, focus on the thing. Then, move it to the orange box in the kitchen.",
+      "task_index": 7,
+      "task_name": "find-non-living-thing",
+      "variation": 273
+    },
+    {
+      "episode_key": "find-non-living-thing:v280",
+      "initial_score": 8,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find a(n) non-living thing. First, focus on the thing. Then, move it to the yellow box in the bathroom.",
+      "task_index": 7,
+      "task_name": "find-non-living-thing",
+      "variation": 280
+    },
+    {
+      "episode_key": "find-non-living-thing:v282",
+      "initial_score": 8,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find a(n) non-living thing. First, focus on the thing. Then, move it to the red box in the living room.",
+      "task_index": 7,
+      "task_name": "find-non-living-thing",
+      "variation": 282
+    },
+    {
+      "episode_key": "find-non-living-thing:v291",
+      "initial_score": 8,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find a(n) non-living thing. First, focus on the thing. Then, move it to the orange box in the bedroom.",
+      "task_index": 7,
+      "task_name": "find-non-living-thing",
+      "variation": 291
+    },
+    {
+      "episode_key": "find-non-living-thing:v295",
+      "initial_score": 8,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find a(n) non-living thing. First, focus on the thing. Then, move it to the green box in the workshop.",
+      "task_index": 7,
+      "task_name": "find-non-living-thing",
+      "variation": 295
+    },
+    {
+      "episode_key": "find-non-living-thing:v298",
+      "initial_score": 8,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find a(n) non-living thing. First, focus on the thing. Then, move it to the yellow box in the workshop.",
+      "task_index": 7,
+      "task_name": "find-non-living-thing",
+      "variation": 298
+    },
+    {
+      "episode_key": "find-plant:v226",
+      "initial_score": 8,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find a(n) plant. First, focus on the thing. Then, move it to the yellow box in the living room.",
+      "task_index": 8,
+      "task_name": "find-plant",
+      "variation": 226
+    },
+    {
+      "episode_key": "find-plant:v231",
+      "initial_score": 8,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find a(n) plant. First, focus on the thing. Then, move it to the orange box in the bedroom.",
+      "task_index": 8,
+      "task_name": "find-plant",
+      "variation": 231
+    },
+    {
+      "episode_key": "find-plant:v233",
+      "initial_score": 8,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find a(n) plant. First, focus on the thing. Then, move it to the purple box in the bedroom.",
+      "task_index": 8,
+      "task_name": "find-plant",
+      "variation": 233
+    },
+    {
+      "episode_key": "find-plant:v234",
+      "initial_score": 8,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find a(n) plant. First, focus on the thing. Then, move it to the red box in the workshop.",
+      "task_index": 8,
+      "task_name": "find-plant",
+      "variation": 234
+    },
+    {
+      "episode_key": "find-plant:v239",
+      "initial_score": 17,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find a(n) plant. First, focus on the thing. Then, move it to the purple box in the workshop.",
+      "task_index": 8,
+      "task_name": "find-plant",
+      "variation": 239
+    },
+    {
+      "episode_key": "find-plant:v243",
+      "initial_score": 17,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find a(n) plant. First, focus on the thing. Then, move it to the orange box in the kitchen.",
+      "task_index": 8,
+      "task_name": "find-plant",
+      "variation": 243
+    },
+    {
+      "episode_key": "find-plant:v248",
+      "initial_score": 8,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find a(n) plant. First, focus on the thing. Then, move it to the blue box in the bathroom.",
+      "task_index": 8,
+      "task_name": "find-plant",
+      "variation": 248
+    },
+    {
+      "episode_key": "find-plant:v260",
+      "initial_score": 8,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find a(n) plant. First, focus on the thing. Then, move it to the blue box in the bedroom.",
+      "task_index": 8,
+      "task_name": "find-plant",
+      "variation": 260
+    },
+    {
+      "episode_key": "find-plant:v267",
+      "initial_score": 17,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find a(n) plant. First, focus on the thing. Then, move it to the orange box in the workshop.",
+      "task_index": 8,
+      "task_name": "find-plant",
+      "variation": 267
+    },
+    {
+      "episode_key": "find-plant:v271",
+      "initial_score": 8,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find a(n) plant. First, focus on the thing. Then, move it to the green box in the kitchen.",
+      "task_index": 8,
+      "task_name": "find-plant",
+      "variation": 271
+    },
+    {
+      "episode_key": "find-plant:v273",
+      "initial_score": 8,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find a(n) plant. First, focus on the thing. Then, move it to the orange box in the kitchen.",
+      "task_index": 8,
+      "task_name": "find-plant",
+      "variation": 273
+    },
+    {
+      "episode_key": "find-plant:v275",
+      "initial_score": 8,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find a(n) plant. First, focus on the thing. Then, move it to the purple box in the kitchen.",
+      "task_index": 8,
+      "task_name": "find-plant",
+      "variation": 275
+    },
+    {
+      "episode_key": "find-plant:v277",
+      "initial_score": 8,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find a(n) plant. First, focus on the thing. Then, move it to the green box in the bathroom.",
+      "task_index": 8,
+      "task_name": "find-plant",
+      "variation": 277
+    },
+    {
+      "episode_key": "find-plant:v280",
+      "initial_score": 8,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find a(n) plant. First, focus on the thing. Then, move it to the yellow box in the bathroom.",
+      "task_index": 8,
+      "task_name": "find-plant",
+      "variation": 280
+    },
+    {
+      "episode_key": "find-plant:v282",
+      "initial_score": 8,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find a(n) plant. First, focus on the thing. Then, move it to the red box in the living room.",
+      "task_index": 8,
+      "task_name": "find-plant",
+      "variation": 282
+    },
+    {
+      "episode_key": "find-plant:v283",
+      "initial_score": 8,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find a(n) plant. First, focus on the thing. Then, move it to the green box in the living room.",
+      "task_index": 8,
+      "task_name": "find-plant",
+      "variation": 283
+    },
+    {
+      "episode_key": "find-plant:v285",
+      "initial_score": 8,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find a(n) plant. First, focus on the thing. Then, move it to the orange box in the living room.",
+      "task_index": 8,
+      "task_name": "find-plant",
+      "variation": 285
+    },
+    {
+      "episode_key": "find-plant:v287",
+      "initial_score": 8,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find a(n) plant. First, focus on the thing. Then, move it to the purple box in the living room.",
+      "task_index": 8,
+      "task_name": "find-plant",
+      "variation": 287
+    },
+    {
+      "episode_key": "find-plant:v290",
+      "initial_score": 8,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find a(n) plant. First, focus on the thing. Then, move it to the blue box in the bedroom.",
+      "task_index": 8,
+      "task_name": "find-plant",
+      "variation": 290
+    },
+    {
+      "episode_key": "find-plant:v292",
+      "initial_score": 8,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find a(n) plant. First, focus on the thing. Then, move it to the yellow box in the bedroom.",
+      "task_index": 8,
+      "task_name": "find-plant",
+      "variation": 292
+    },
+    {
+      "episode_key": "lifespan-longest-lived:v95",
+      "initial_score": 0,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find the animal with the longest life span.  The animals are in the 'outside' location.  Focus on the animal with the longest life span.",
+      "task_index": 17,
+      "task_name": "lifespan-longest-lived",
+      "variation": 95
+    },
+    {
+      "episode_key": "lifespan-longest-lived:v97",
+      "initial_score": 0,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find the animal with the longest life span.  The animals are in the 'outside' location.  Focus on the animal with the longest life span.",
+      "task_index": 17,
+      "task_name": "lifespan-longest-lived",
+      "variation": 97
+    },
+    {
+      "episode_key": "lifespan-longest-lived:v99",
+      "initial_score": 0,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find the animal with the longest life span.  The animals are in the 'outside' location.  Focus on the animal with the longest life span.",
+      "task_index": 17,
+      "task_name": "lifespan-longest-lived",
+      "variation": 99
+    },
+    {
+      "episode_key": "lifespan-longest-lived:v100",
+      "initial_score": 0,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find the animal with the longest life span.  The animals are in the 'outside' location.  Focus on the animal with the longest life span.",
+      "task_index": 17,
+      "task_name": "lifespan-longest-lived",
+      "variation": 100
+    },
+    {
+      "episode_key": "lifespan-longest-lived:v102",
+      "initial_score": 0,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find the animal with the longest life span.  The animals are in the 'outside' location.  Focus on the animal with the longest life span.",
+      "task_index": 17,
+      "task_name": "lifespan-longest-lived",
+      "variation": 102
+    },
+    {
+      "episode_key": "lifespan-longest-lived:v103",
+      "initial_score": 0,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find the animal with the longest life span.  The animals are in the 'outside' location.  Focus on the animal with the longest life span.",
+      "task_index": 17,
+      "task_name": "lifespan-longest-lived",
+      "variation": 103
+    },
+    {
+      "episode_key": "lifespan-longest-lived:v104",
+      "initial_score": 0,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find the animal with the longest life span.  The animals are in the 'outside' location.  Focus on the animal with the longest life span.",
+      "task_index": 17,
+      "task_name": "lifespan-longest-lived",
+      "variation": 104
+    },
+    {
+      "episode_key": "lifespan-longest-lived:v105",
+      "initial_score": 50,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find the animal with the longest life span.  The animals are in the 'outside' location.  Focus on the animal with the longest life span.",
+      "task_index": 17,
+      "task_name": "lifespan-longest-lived",
+      "variation": 105
+    },
+    {
+      "episode_key": "lifespan-longest-lived:v106",
+      "initial_score": 0,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find the animal with the longest life span.  The animals are in the 'outside' location.  Focus on the animal with the longest life span.",
+      "task_index": 17,
+      "task_name": "lifespan-longest-lived",
+      "variation": 106
+    },
+    {
+      "episode_key": "lifespan-longest-lived:v108",
+      "initial_score": 0,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find the animal with the longest life span.  The animals are in the 'outside' location.  Focus on the animal with the longest life span.",
+      "task_index": 17,
+      "task_name": "lifespan-longest-lived",
+      "variation": 108
+    },
+    {
+      "episode_key": "lifespan-longest-lived:v109",
+      "initial_score": 0,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find the animal with the longest life span.  The animals are in the 'outside' location.  Focus on the animal with the longest life span.",
+      "task_index": 17,
+      "task_name": "lifespan-longest-lived",
+      "variation": 109
+    },
+    {
+      "episode_key": "lifespan-longest-lived:v110",
+      "initial_score": 50,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find the animal with the longest life span.  The animals are in the 'outside' location.  Focus on the animal with the longest life span.",
+      "task_index": 17,
+      "task_name": "lifespan-longest-lived",
+      "variation": 110
+    },
+    {
+      "episode_key": "lifespan-longest-lived:v113",
+      "initial_score": 0,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find the animal with the longest life span.  The animals are in the 'outside' location.  Focus on the animal with the longest life span.",
+      "task_index": 17,
+      "task_name": "lifespan-longest-lived",
+      "variation": 113
+    },
+    {
+      "episode_key": "lifespan-longest-lived:v116",
+      "initial_score": 0,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find the animal with the longest life span.  The animals are in the 'outside' location.  Focus on the animal with the longest life span.",
+      "task_index": 17,
+      "task_name": "lifespan-longest-lived",
+      "variation": 116
+    },
+    {
+      "episode_key": "lifespan-longest-lived:v118",
+      "initial_score": 50,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find the animal with the longest life span.  The animals are in the 'outside' location.  Focus on the animal with the longest life span.",
+      "task_index": 17,
+      "task_name": "lifespan-longest-lived",
+      "variation": 118
+    },
+    {
+      "episode_key": "lifespan-longest-lived:v121",
+      "initial_score": 0,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find the animal with the longest life span.  The animals are in the 'outside' location.  Focus on the animal with the longest life span.",
+      "task_index": 17,
+      "task_name": "lifespan-longest-lived",
+      "variation": 121
+    },
+    {
+      "episode_key": "lifespan-shortest-lived:v93",
+      "initial_score": 0,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find the animal with the shortest life span.  The animals are in the 'outside' location.  Focus on the animal with the shortest life span.",
+      "task_index": 19,
+      "task_name": "lifespan-shortest-lived",
+      "variation": 93
+    },
+    {
+      "episode_key": "lifespan-shortest-lived:v96",
+      "initial_score": 0,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find the animal with the shortest life span.  The animals are in the 'outside' location.  Focus on the animal with the shortest life span.",
+      "task_index": 19,
+      "task_name": "lifespan-shortest-lived",
+      "variation": 96
+    },
+    {
+      "episode_key": "lifespan-shortest-lived:v98",
+      "initial_score": 0,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find the animal with the shortest life span.  The animals are in the 'outside' location.  Focus on the animal with the shortest life span.",
+      "task_index": 19,
+      "task_name": "lifespan-shortest-lived",
+      "variation": 98
+    },
+    {
+      "episode_key": "lifespan-shortest-lived:v102",
+      "initial_score": 0,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find the animal with the shortest life span.  The animals are in the 'outside' location.  Focus on the animal with the shortest life span.",
+      "task_index": 19,
+      "task_name": "lifespan-shortest-lived",
+      "variation": 102
+    },
+    {
+      "episode_key": "lifespan-shortest-lived:v103",
+      "initial_score": 0,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find the animal with the shortest life span.  The animals are in the 'outside' location.  Focus on the animal with the shortest life span.",
+      "task_index": 19,
+      "task_name": "lifespan-shortest-lived",
+      "variation": 103
+    },
+    {
+      "episode_key": "lifespan-shortest-lived:v105",
+      "initial_score": 50,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find the animal with the shortest life span.  The animals are in the 'outside' location.  Focus on the animal with the shortest life span.",
+      "task_index": 19,
+      "task_name": "lifespan-shortest-lived",
+      "variation": 105
+    },
+    {
+      "episode_key": "lifespan-shortest-lived:v106",
+      "initial_score": 0,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find the animal with the shortest life span.  The animals are in the 'outside' location.  Focus on the animal with the shortest life span.",
+      "task_index": 19,
+      "task_name": "lifespan-shortest-lived",
+      "variation": 106
+    },
+    {
+      "episode_key": "lifespan-shortest-lived:v107",
+      "initial_score": 50,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find the animal with the shortest life span.  The animals are in the 'outside' location.  Focus on the animal with the shortest life span.",
+      "task_index": 19,
+      "task_name": "lifespan-shortest-lived",
+      "variation": 107
+    },
+    {
+      "episode_key": "lifespan-shortest-lived:v108",
+      "initial_score": 0,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find the animal with the shortest life span.  The animals are in the 'outside' location.  Focus on the animal with the shortest life span.",
+      "task_index": 19,
+      "task_name": "lifespan-shortest-lived",
+      "variation": 108
+    },
+    {
+      "episode_key": "lifespan-shortest-lived:v110",
+      "initial_score": 50,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find the animal with the shortest life span.  The animals are in the 'outside' location.  Focus on the animal with the shortest life span.",
+      "task_index": 19,
+      "task_name": "lifespan-shortest-lived",
+      "variation": 110
+    },
+    {
+      "episode_key": "lifespan-shortest-lived:v111",
+      "initial_score": 0,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find the animal with the shortest life span.  The animals are in the 'outside' location.  Focus on the animal with the shortest life span.",
+      "task_index": 19,
+      "task_name": "lifespan-shortest-lived",
+      "variation": 111
+    },
+    {
+      "episode_key": "lifespan-shortest-lived:v112",
+      "initial_score": 0,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find the animal with the shortest life span.  The animals are in the 'outside' location.  Focus on the animal with the shortest life span.",
+      "task_index": 19,
+      "task_name": "lifespan-shortest-lived",
+      "variation": 112
+    },
+    {
+      "episode_key": "lifespan-shortest-lived:v117",
+      "initial_score": 0,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find the animal with the shortest life span.  The animals are in the 'outside' location.  Focus on the animal with the shortest life span.",
+      "task_index": 19,
+      "task_name": "lifespan-shortest-lived",
+      "variation": 117
+    },
+    {
+      "episode_key": "lifespan-shortest-lived:v118",
+      "initial_score": 50,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find the animal with the shortest life span.  The animals are in the 'outside' location.  Focus on the animal with the shortest life span.",
+      "task_index": 19,
+      "task_name": "lifespan-shortest-lived",
+      "variation": 118
+    },
+    {
+      "episode_key": "lifespan-shortest-lived:v120",
+      "initial_score": 0,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find the animal with the shortest life span.  The animals are in the 'outside' location.  Focus on the animal with the shortest life span.",
+      "task_index": 19,
+      "task_name": "lifespan-shortest-lived",
+      "variation": 120
+    },
+    {
+      "episode_key": "lifespan-shortest-lived:v121",
+      "initial_score": 0,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find the animal with the shortest life span.  The animals are in the 'outside' location.  Focus on the animal with the shortest life span.",
+      "task_index": 19,
+      "task_name": "lifespan-shortest-lived",
+      "variation": 121
+    },
+    {
+      "episode_key": "lifespan-longest-lived-then-shortest-lived:v93",
+      "initial_score": 0,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find the animal with the longest life span, then the shortest life span. First, focus on the animal with the longest life span.  Then, focus on the animal with the shortest life span. The animals are in the 'outside' location.",
+      "task_index": 18,
+      "task_name": "lifespan-longest-lived-then-shortest-lived",
+      "variation": 93
+    },
+    {
+      "episode_key": "lifespan-longest-lived-then-shortest-lived:v94",
+      "initial_score": 0,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find the animal with the longest life span, then the shortest life span. First, focus on the animal with the longest life span.  Then, focus on the animal with the shortest life span. The animals are in the 'outside' location.",
+      "task_index": 18,
+      "task_name": "lifespan-longest-lived-then-shortest-lived",
+      "variation": 94
+    },
+    {
+      "episode_key": "lifespan-longest-lived-then-shortest-lived:v95",
+      "initial_score": 0,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find the animal with the longest life span, then the shortest life span. First, focus on the animal with the longest life span.  Then, focus on the animal with the shortest life span. The animals are in the 'outside' location.",
+      "task_index": 18,
+      "task_name": "lifespan-longest-lived-then-shortest-lived",
+      "variation": 95
+    },
+    {
+      "episode_key": "lifespan-longest-lived-then-shortest-lived:v96",
+      "initial_score": 0,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find the animal with the longest life span, then the shortest life span. First, focus on the animal with the longest life span.  Then, focus on the animal with the shortest life span. The animals are in the 'outside' location.",
+      "task_index": 18,
+      "task_name": "lifespan-longest-lived-then-shortest-lived",
+      "variation": 96
+    },
+    {
+      "episode_key": "lifespan-longest-lived-then-shortest-lived:v97",
+      "initial_score": 0,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find the animal with the longest life span, then the shortest life span. First, focus on the animal with the longest life span.  Then, focus on the animal with the shortest life span. The animals are in the 'outside' location.",
+      "task_index": 18,
+      "task_name": "lifespan-longest-lived-then-shortest-lived",
+      "variation": 97
+    },
+    {
+      "episode_key": "lifespan-longest-lived-then-shortest-lived:v99",
+      "initial_score": 0,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find the animal with the longest life span, then the shortest life span. First, focus on the animal with the longest life span.  Then, focus on the animal with the shortest life span. The animals are in the 'outside' location.",
+      "task_index": 18,
+      "task_name": "lifespan-longest-lived-then-shortest-lived",
+      "variation": 99
+    },
+    {
+      "episode_key": "lifespan-longest-lived-then-shortest-lived:v102",
+      "initial_score": 0,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find the animal with the longest life span, then the shortest life span. First, focus on the animal with the longest life span.  Then, focus on the animal with the shortest life span. The animals are in the 'outside' location.",
+      "task_index": 18,
+      "task_name": "lifespan-longest-lived-then-shortest-lived",
+      "variation": 102
+    },
+    {
+      "episode_key": "lifespan-longest-lived-then-shortest-lived:v103",
+      "initial_score": 0,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find the animal with the longest life span, then the shortest life span. First, focus on the animal with the longest life span.  Then, focus on the animal with the shortest life span. The animals are in the 'outside' location.",
+      "task_index": 18,
+      "task_name": "lifespan-longest-lived-then-shortest-lived",
+      "variation": 103
+    },
+    {
+      "episode_key": "lifespan-longest-lived-then-shortest-lived:v109",
+      "initial_score": 0,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find the animal with the longest life span, then the shortest life span. First, focus on the animal with the longest life span.  Then, focus on the animal with the shortest life span. The animals are in the 'outside' location.",
+      "task_index": 18,
+      "task_name": "lifespan-longest-lived-then-shortest-lived",
+      "variation": 109
+    },
+    {
+      "episode_key": "lifespan-longest-lived-then-shortest-lived:v112",
+      "initial_score": 0,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find the animal with the longest life span, then the shortest life span. First, focus on the animal with the longest life span.  Then, focus on the animal with the shortest life span. The animals are in the 'outside' location.",
+      "task_index": 18,
+      "task_name": "lifespan-longest-lived-then-shortest-lived",
+      "variation": 112
+    },
+    {
+      "episode_key": "lifespan-longest-lived-then-shortest-lived:v115",
+      "initial_score": 0,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find the animal with the longest life span, then the shortest life span. First, focus on the animal with the longest life span.  Then, focus on the animal with the shortest life span. The animals are in the 'outside' location.",
+      "task_index": 18,
+      "task_name": "lifespan-longest-lived-then-shortest-lived",
+      "variation": 115
+    },
+    {
+      "episode_key": "lifespan-longest-lived-then-shortest-lived:v116",
+      "initial_score": 0,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find the animal with the longest life span, then the shortest life span. First, focus on the animal with the longest life span.  Then, focus on the animal with the shortest life span. The animals are in the 'outside' location.",
+      "task_index": 18,
+      "task_name": "lifespan-longest-lived-then-shortest-lived",
+      "variation": 116
+    },
+    {
+      "episode_key": "lifespan-longest-lived-then-shortest-lived:v117",
+      "initial_score": 0,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find the animal with the longest life span, then the shortest life span. First, focus on the animal with the longest life span.  Then, focus on the animal with the shortest life span. The animals are in the 'outside' location.",
+      "task_index": 18,
+      "task_name": "lifespan-longest-lived-then-shortest-lived",
+      "variation": 117
+    },
+    {
+      "episode_key": "lifespan-longest-lived-then-shortest-lived:v118",
+      "initial_score": 33,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find the animal with the longest life span, then the shortest life span. First, focus on the animal with the longest life span.  Then, focus on the animal with the shortest life span. The animals are in the 'outside' location.",
+      "task_index": 18,
+      "task_name": "lifespan-longest-lived-then-shortest-lived",
+      "variation": 118
+    },
+    {
+      "episode_key": "lifespan-longest-lived-then-shortest-lived:v119",
+      "initial_score": 0,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find the animal with the longest life span, then the shortest life span. First, focus on the animal with the longest life span.  Then, focus on the animal with the shortest life span. The animals are in the 'outside' location.",
+      "task_index": 18,
+      "task_name": "lifespan-longest-lived-then-shortest-lived",
+      "variation": 119
+    },
+    {
+      "episode_key": "lifespan-longest-lived-then-shortest-lived:v122",
+      "initial_score": 0,
+      "simplifications_used": "noElectricalAction, openDoors, selfWateringFlowerPots, teleportAction",
+      "task_description": "Your task is to find the animal with the longest life span, then the shortest life span. First, focus on the animal with the longest life span.  Then, focus on the animal with the shortest life span. The animals are in the 'outside' location.",
+      "task_index": 18,
+      "task_name": "lifespan-longest-lived-then-shortest-lived",
+      "variation": 122
+    }
+  ],
+  "gold_usage": "gold_action_sequence and gold_focus_objects are offline coverage annotations only; never expose them to a policy or self-teacher prompt",
+  "preset": "easy",
+  "scienceworld_jar_sha256": "f4e1fdce0cdabe1bab7128a7e78ea820210d9db3c28d7272bcbbc3f3a1c5f0d7",
+  "scienceworld_version": "1.2.3",
+  "selection": {
+    "all_tasks": 0,
+    "per_family": {
+      "find-animal": {
+        "available": 75,
+        "selected": 20
+      },
+      "find-living-thing": {
+        "available": 75,
+        "selected": 20
+      },
+      "find-non-living-thing": {
+        "available": 75,
+        "selected": 20
+      },
+      "find-plant": {
+        "available": 75,
+        "selected": 20
+      },
+      "lifespan-longest-lived": {
+        "available": 32,
+        "selected": 16
+      },
+      "lifespan-longest-lived-then-shortest-lived": {
+        "available": 32,
+        "selected": 16
+      },
+      "lifespan-shortest-lived": {
+        "available": 32,
+        "selected": 16
+      }
+    },
+    "seed": 1000,
+    "size": 128
+  },
+  "split": "test",
+  "task_names": [
+    "boil",
+    "change-the-state-of-matter-of",
+    "chemistry-mix",
+    "chemistry-mix-paint-secondary-color",
+    "chemistry-mix-paint-tertiary-color",
+    "find-animal",
+    "find-living-thing",
+    "find-non-living-thing",
+    "find-plant",
+    "freeze",
+    "grow-fruit",
+    "grow-plant",
+    "identify-life-stages-1",
+    "identify-life-stages-2",
+    "inclined-plane-determine-angle",
+    "inclined-plane-friction-named-surfaces",
+    "inclined-plane-friction-unnamed-surfaces",
+    "lifespan-longest-lived",
+    "lifespan-longest-lived-then-shortest-lived",
+    "lifespan-shortest-lived",
+    "measure-melting-point-known-substance",
+    "measure-melting-point-unknown-substance",
+    "melt",
+    "mendelian-genetics-known-plant",
+    "mendelian-genetics-unknown-plant",
+    "power-component",
+    "power-component-renewable-vs-nonrenewable-energy",
+    "test-conductivity",
+    "test-conductivity-of-unknown-substances",
+    "use-thermometer"
+  ]
+}

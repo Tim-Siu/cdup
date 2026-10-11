@@ -1,0 +1,2851 @@
+{
+  "recipe": "scienceworld_experience",
+  "episodes": 512,
+  "families": {
+    "lifespan-longest-lived-then-shortest-lived": {
+      "episodes": 64,
+      "completed": 4,
+      "wrong_focus": 59,
+      "max_step": 1,
+      "accepted_focus": [
+        [
+          "baby brown bear",
+          3
+        ],
+        [
+          "crocodile egg",
+          3
+        ],
+        [
+          "baby elephant",
+          2
+        ],
+        [
+          "baby hedgehog",
+          2
+        ],
+        [
+          "crocodile",
+          2
+        ],
+        [
+          "baby mouse",
+          1
+        ],
+        [
+          "chameleon egg",
+          1
+        ],
+        [
+          "giant tortoise egg",
+          1
+        ],
+        [
+          "parrot egg",
+          1
+        ]
+      ],
+      "accepted_focus_by_order": {
+        "1": [
+          [
+            "baby brown bear",
+            3
+          ],
+          [
+            "crocodile egg",
+            3
+          ],
+          [
+            "baby elephant",
+            2
+          ],
+          [
+            "crocodile",
+            2
+          ],
+          [
+            "giant tortoise egg",
+            1
+          ],
+          [
+            "parrot egg",
+            1
+          ]
+        ],
+        "2": [
+          [
+            "baby hedgehog",
+            2
+          ],
+          [
+            "baby mouse",
+            1
+          ],
+          [
+            "chameleon egg",
+            1
+          ]
+        ]
+      },
+      "rejected_focus": [
+        [
+          "bee hive",
+          12
+        ],
+        [
+          "outside",
+          12
+        ],
+        [
+          "baby beaver",
+          5
+        ],
+        [
+          "greenhouse",
+          4
+        ],
+        [
+          "chameleon",
+          3
+        ],
+        [
+          "baby hedgehog",
+          2
+        ],
+        [
+          "common toad",
+          2
+        ],
+        [
+          "crocodile",
+          2
+        ],
+        [
+          "hallway",
+          2
+        ],
+        [
+          "toilet",
+          2
+        ],
+        [
+          "agent",
+          1
+        ],
+        [
+          "baby ant",
+          1
+        ],
+        [
+          "baby chipmunk",
+          1
+        ],
+        [
+          "baby dragonfly",
+          1
+        ],
+        [
+          "baby wolf",
+          1
+        ],
+        [
+          "battery",
+          1
+        ],
+        [
+          "bee 1",
+          1
+        ],
+        [
+          "crocodile egg",
+          1
+        ],
+        [
+          "door to outside",
+          1
+        ],
+        [
+          "egg parrot",
+          1
+        ],
+        [
+          "giant tortoise egg",
+          1
+        ],
+        [
+          "picture",
+          1
+        ],
+        [
+          "the agent",
+          1
+        ]
+      ],
+      "rejected_focus_by_order": {
+        "1": [
+          [
+            "bee hive",
+            12
+          ],
+          [
+            "outside",
+            12
+          ],
+          [
+            "baby beaver",
+            4
+          ],
+          [
+            "greenhouse",
+            4
+          ],
+          [
+            "chameleon",
+            3
+          ],
+          [
+            "baby hedgehog",
+            2
+          ],
+          [
+            "common toad",
+            2
+          ],
+          [
+            "hallway",
+            2
+          ],
+          [
+            "toilet",
+            2
+          ],
+          [
+            "agent",
+            1
+          ],
+          [
+            "baby ant",
+            1
+          ],
+          [
+            "baby dragonfly",
+            1
+          ],
+          [
+            "baby wolf",
+            1
+          ],
+          [
+            "battery",
+            1
+          ],
+          [
+            "bee 1",
+            1
+          ],
+          [
+            "door to outside",
+            1
+          ],
+          [
+            "picture",
+            1
+          ]
+        ],
+        "2": [
+          [
+            "crocodile",
+            2
+          ],
+          [
+            "baby beaver",
+            1
+          ],
+          [
+            "baby chipmunk",
+            1
+          ],
+          [
+            "crocodile egg",
+            1
+          ],
+          [
+            "egg parrot",
+            1
+          ],
+          [
+            "giant tortoise egg",
+            1
+          ],
+          [
+            "the agent",
+            1
+          ]
+        ]
+      },
+      "accepted_focus_rooms": [
+        [
+          "outside",
+          10
+        ],
+        [
+          "unknown",
+          5
+        ],
+        [
+          "greenhouse",
+          1
+        ]
+      ],
+      "rewarded_destinations": [
+        [
+          "outside",
+          4
+        ],
+        [
+          "greenhouse",
+          3
+        ],
+        [
+          "living room",
+          1
+        ],
+        [
+          "the greenhouse",
+          1
+        ]
+      ],
+      "rewarded_moves": [],
+      "rewarded_pickups": [],
+      "unsuccessful_focus": [],
+      "delivery_refused": [],
+      "best_skeletons": [
+        {
+          "episode_key": "lifespan-longest-lived-then-shortest-lived:v16:r0",
+          "final_score": 100.0,
+          "num_steps": 3,
+          "actions": [
+            "focus on baby brown bear",
+            "focus on baby hedgehog"
+          ]
+        },
+        {
+          "episode_key": "lifespan-longest-lived-then-shortest-lived:v5:r1",
+          "final_score": 100.0,
+          "num_steps": 8,
+          "actions": [
+            "go hallway",
+            "go outside",
+            "focus on crocodile",
+            "focus on baby mouse"
+          ]
+        },
+        {
+          "episode_key": "lifespan-longest-lived-then-shortest-lived:v10:r0",
+          "final_score": 100.0,
+          "num_steps": 16,
+          "actions": [
+            "go hallway",
+            "go to outside",
+            "focus on baby brown bear",
+            "focus on chameleon egg"
+          ]
+        }
+      ]
+    },
+    "lifespan-longest-lived": {
+      "episodes": 64,
+      "completed": 13,
+      "wrong_focus": 51,
+      "max_step": 0,
+      "accepted_focus": [
+        [
+          "egg giant tortoise",
+          3
+        ],
+        [
+          "baby baby elephant",
+          2
+        ],
+        [
+          "baby brown bear",
+          2
+        ],
+        [
+          "giant tortoise egg",
+          2
+        ],
+        [
+          "baby baby brown bear",
+          1
+        ],
+        [
+          "crocodile",
+          1
+        ],
+        [
+          "egg parrot",
+          1
+        ],
+        [
+          "parrot egg",
+          1
+        ]
+      ],
+      "accepted_focus_by_order": {
+        "1": [
+          [
+            "egg giant tortoise",
+            3
+          ],
+          [
+            "baby baby elephant",
+            2
+          ],
+          [
+            "baby brown bear",
+            2
+          ],
+          [
+            "giant tortoise egg",
+            2
+          ],
+          [
+            "baby baby brown bear",
+            1
+          ],
+          [
+            "crocodile",
+            1
+          ],
+          [
+            "egg parrot",
+            1
+          ],
+          [
+            "parrot egg",
+            1
+          ]
+        ],
+        "2": []
+      },
+      "rejected_focus": [
+        [
+          "bee hive",
+          8
+        ],
+        [
+          "baby beaver",
+          7
+        ],
+        [
+          "outside",
+          6
+        ],
+        [
+          "chameleon",
+          3
+        ],
+        [
+          "common toad",
+          3
+        ],
+        [
+          "ground",
+          3
+        ],
+        [
+          "ant",
+          2
+        ],
+        [
+          "baby rabbit",
+          2
+        ],
+        [
+          "baby wolf",
+          2
+        ],
+        [
+          "cupboard",
+          2
+        ],
+        [
+          "door",
+          2
+        ],
+        [
+          "baby ant",
+          1
+        ],
+        [
+          "baby baby hedgehog",
+          1
+        ],
+        [
+          "baby chipmunk",
+          1
+        ],
+        [
+          "baby hedgehog",
+          1
+        ],
+        [
+          "bowl",
+          1
+        ],
+        [
+          "frog egg",
+          1
+        ],
+        [
+          "greenhouse",
+          1
+        ],
+        [
+          "hallway",
+          1
+        ],
+        [
+          "stopwatch",
+          1
+        ],
+        [
+          "the greenhouse",
+          1
+        ],
+        [
+          "workshop",
+          1
+        ]
+      ],
+      "rejected_focus_by_order": {
+        "1": [
+          [
+            "bee hive",
+            8
+          ],
+          [
+            "baby beaver",
+            7
+          ],
+          [
+            "outside",
+            6
+          ],
+          [
+            "chameleon",
+            3
+          ],
+          [
+            "common toad",
+            3
+          ],
+          [
+            "ground",
+            3
+          ],
+          [
+            "ant",
+            2
+          ],
+          [
+            "baby rabbit",
+            2
+          ],
+          [
+            "baby wolf",
+            2
+          ],
+          [
+            "cupboard",
+            2
+          ],
+          [
+            "door",
+            2
+          ],
+          [
+            "baby ant",
+            1
+          ],
+          [
+            "baby baby hedgehog",
+            1
+          ],
+          [
+            "baby chipmunk",
+            1
+          ],
+          [
+            "baby hedgehog",
+            1
+          ],
+          [
+            "bowl",
+            1
+          ],
+          [
+            "frog egg",
+            1
+          ],
+          [
+            "greenhouse",
+            1
+          ],
+          [
+            "hallway",
+            1
+          ],
+          [
+            "stopwatch",
+            1
+          ],
+          [
+            "the greenhouse",
+            1
+          ],
+          [
+            "workshop",
+            1
+          ]
+        ],
+        "2": []
+      },
+      "accepted_focus_rooms": [
+        [
+          "outside",
+          10
+        ],
+        [
+          "unknown",
+          3
+        ]
+      ],
+      "rewarded_destinations": [
+        [
+          "greenhouse",
+          2
+        ],
+        [
+          "outside",
+          1
+        ]
+      ],
+      "rewarded_moves": [],
+      "rewarded_pickups": [],
+      "unsuccessful_focus": [],
+      "delivery_refused": [],
+      "best_skeletons": [
+        {
+          "episode_key": "lifespan-longest-lived:v16:r0",
+          "final_score": 100.0,
+          "num_steps": 1,
+          "actions": [
+            "focus on baby brown bear"
+          ]
+        },
+        {
+          "episode_key": "lifespan-longest-lived:v3:r1",
+          "final_score": 100.0,
+          "num_steps": 1,
+          "actions": [
+            "focus on parrot egg"
+          ]
+        },
+        {
+          "episode_key": "lifespan-longest-lived:v50:r1",
+          "final_score": 100.0,
+          "num_steps": 2,
+          "actions": [
+            "go outside",
+            "focus on baby baby brown bear"
+          ]
+        }
+      ]
+    },
+    "lifespan-shortest-lived": {
+      "episodes": 64,
+      "completed": 16,
+      "wrong_focus": 46,
+      "max_step": 2,
+      "accepted_focus": [
+        [
+          "baby ant",
+          4
+        ],
+        [
+          "baby mouse",
+          4
+        ],
+        [
+          "ant",
+          2
+        ],
+        [
+          "baby dragonfly",
+          2
+        ],
+        [
+          "baby baby hedgehog",
+          1
+        ],
+        [
+          "baby baby mouse",
+          1
+        ],
+        [
+          "baby hedgehog",
+          1
+        ],
+        [
+          "chameleon egg",
+          1
+        ]
+      ],
+      "accepted_focus_by_order": {
+        "1": [
+          [
+            "baby ant",
+            4
+          ],
+          [
+            "baby mouse",
+            4
+          ],
+          [
+            "ant",
+            2
+          ],
+          [
+            "baby dragonfly",
+            2
+          ],
+          [
+            "baby baby hedgehog",
+            1
+          ],
+          [
+            "baby baby mouse",
+            1
+          ],
+          [
+            "baby hedgehog",
+            1
+          ],
+          [
+            "chameleon egg",
+            1
+          ]
+        ],
+        "2": []
+      },
+      "rejected_focus": [
+        [
+          "bee hive",
+          8
+        ],
+        [
+          "baby baby chipmunk",
+          3
+        ],
+        [
+          "baby rabbit",
+          3
+        ],
+        [
+          "frog egg",
+          3
+        ],
+        [
+          "outside",
+          3
+        ],
+        [
+          "baby baby rabbit",
+          2
+        ],
+        [
+          "baby chipmunk",
+          2
+        ],
+        [
+          "baby wolf",
+          2
+        ],
+        [
+          "common toad",
+          2
+        ],
+        [
+          "door to greenhouse",
+          2
+        ],
+        [
+          "ground",
+          2
+        ],
+        [
+          "substance in toilet",
+          2
+        ],
+        [
+          "adult bee",
+          1
+        ],
+        [
+          "adult bee in bee hive",
+          1
+        ],
+        [
+          "baby baby beaver",
+          1
+        ],
+        [
+          "baby baby elephant",
+          1
+        ],
+        [
+          "baby baby wolf",
+          1
+        ],
+        [
+          "baby beaver",
+          1
+        ],
+        [
+          "baby elephant",
+          1
+        ],
+        [
+          "bee 0",
+          1
+        ],
+        [
+          "bowl",
+          1
+        ],
+        [
+          "greenhouse",
+          1
+        ],
+        [
+          "parrot",
+          1
+        ],
+        [
+          "the bee hive",
+          1
+        ]
+      ],
+      "rejected_focus_by_order": {
+        "1": [
+          [
+            "bee hive",
+            8
+          ],
+          [
+            "baby baby chipmunk",
+            3
+          ],
+          [
+            "baby rabbit",
+            3
+          ],
+          [
+            "frog egg",
+            3
+          ],
+          [
+            "outside",
+            3
+          ],
+          [
+            "baby baby rabbit",
+            2
+          ],
+          [
+            "baby chipmunk",
+            2
+          ],
+          [
+            "baby wolf",
+            2
+          ],
+          [
+            "common toad",
+            2
+          ],
+          [
+            "door to greenhouse",
+            2
+          ],
+          [
+            "ground",
+            2
+          ],
+          [
+            "substance in toilet",
+            2
+          ],
+          [
+            "adult bee",
+            1
+          ],
+          [
+            "adult bee in bee hive",
+            1
+          ],
+          [
+            "baby baby beaver",
+            1
+          ],
+          [
+            "baby baby elephant",
+            1
+          ],
+          [
+            "baby baby wolf",
+            1
+          ],
+          [
+            "baby beaver",
+            1
+          ],
+          [
+            "baby elephant",
+            1
+          ],
+          [
+            "bee 0",
+            1
+          ],
+          [
+            "bowl",
+            1
+          ],
+          [
+            "greenhouse",
+            1
+          ],
+          [
+            "parrot",
+            1
+          ],
+          [
+            "the bee hive",
+            1
+          ]
+        ],
+        "2": []
+      },
+      "accepted_focus_rooms": [
+        [
+          "outside",
+          16
+        ]
+      ],
+      "rewarded_destinations": [
+        [
+          "greenhouse",
+          2
+        ],
+        [
+          "outside",
+          2
+        ],
+        [
+          "art studio",
+          1
+        ],
+        [
+          "the greenhouse",
+          1
+        ],
+        [
+          "the outside",
+          1
+        ]
+      ],
+      "rewarded_moves": [],
+      "rewarded_pickups": [],
+      "unsuccessful_focus": [],
+      "delivery_refused": [],
+      "best_skeletons": [
+        {
+          "episode_key": "lifespan-shortest-lived:v21:r1",
+          "final_score": 100.0,
+          "num_steps": 3,
+          "actions": [
+            "go kitchen",
+            "go outside",
+            "focus on ant"
+          ]
+        },
+        {
+          "episode_key": "lifespan-shortest-lived:v25:r0",
+          "final_score": 100.0,
+          "num_steps": 3,
+          "actions": [
+            "go outside",
+            "focus on baby ant"
+          ]
+        },
+        {
+          "episode_key": "lifespan-shortest-lived:v47:r1",
+          "final_score": 100.0,
+          "num_steps": 3,
+          "actions": [
+            "go outside",
+            "focus on baby baby mouse"
+          ]
+        }
+      ]
+    },
+    "find-animal": {
+      "episodes": 80,
+      "completed": 0,
+      "wrong_focus": 70,
+      "max_step": 10,
+      "accepted_focus": [
+        [
+          "blue jay",
+          3
+        ],
+        [
+          "blue jay egg",
+          3
+        ],
+        [
+          "bee in greenhouse",
+          1
+        ],
+        [
+          "butterfly",
+          1
+        ],
+        [
+          "butterfly egg",
+          1
+        ],
+        [
+          "egg frog",
+          1
+        ],
+        [
+          "egg parrot",
+          1
+        ]
+      ],
+      "accepted_focus_by_order": {
+        "1": [
+          [
+            "blue jay",
+            3
+          ],
+          [
+            "blue jay egg",
+            3
+          ],
+          [
+            "bee in greenhouse",
+            1
+          ],
+          [
+            "butterfly",
+            1
+          ],
+          [
+            "butterfly egg",
+            1
+          ],
+          [
+            "egg frog",
+            1
+          ],
+          [
+            "egg parrot",
+            1
+          ]
+        ],
+        "2": []
+      },
+      "rejected_focus": [
+        [
+          "air",
+          10
+        ],
+        [
+          "bee hive",
+          8
+        ],
+        [
+          "cupboard",
+          6
+        ],
+        [
+          "agent",
+          4
+        ],
+        [
+          "closet",
+          4
+        ],
+        [
+          "hallway",
+          4
+        ],
+        [
+          "picture",
+          4
+        ],
+        [
+          "bowl",
+          3
+        ],
+        [
+          "drawing",
+          3
+        ],
+        [
+          "book shelf",
+          2
+        ],
+        [
+          "door to kitchen",
+          2
+        ],
+        [
+          "purple box",
+          2
+        ],
+        [
+          "adult pea plant",
+          1
+        ],
+        [
+          "bathroom",
+          1
+        ],
+        [
+          "bathtub",
+          1
+        ],
+        [
+          "blue box",
+          1
+        ],
+        [
+          "chair",
+          1
+        ],
+        [
+          "cup containing blue paint",
+          1
+        ],
+        [
+          "cup containing yellow paint",
+          1
+        ],
+        [
+          "door",
+          1
+        ],
+        [
+          "flower pot 8",
+          1
+        ],
+        [
+          "green box",
+          1
+        ],
+        [
+          "greenhouse",
+          1
+        ],
+        [
+          "jug",
+          1
+        ],
+        [
+          "kitchen",
+          1
+        ],
+        [
+          "object",
+          1
+        ],
+        [
+          "outside",
+          1
+        ],
+        [
+          "potato",
+          1
+        ],
+        [
+          "the agent",
+          1
+        ],
+        [
+          "yellow box",
+          1
+        ]
+      ],
+      "rejected_focus_by_order": {
+        "1": [
+          [
+            "air",
+            10
+          ],
+          [
+            "bee hive",
+            8
+          ],
+          [
+            "cupboard",
+            6
+          ],
+          [
+            "agent",
+            4
+          ],
+          [
+            "closet",
+            4
+          ],
+          [
+            "hallway",
+            4
+          ],
+          [
+            "picture",
+            4
+          ],
+          [
+            "bowl",
+            3
+          ],
+          [
+            "drawing",
+            3
+          ],
+          [
+            "book shelf",
+            2
+          ],
+          [
+            "door to kitchen",
+            2
+          ],
+          [
+            "purple box",
+            2
+          ],
+          [
+            "adult pea plant",
+            1
+          ],
+          [
+            "bathtub",
+            1
+          ],
+          [
+            "blue box",
+            1
+          ],
+          [
+            "chair",
+            1
+          ],
+          [
+            "cup containing blue paint",
+            1
+          ],
+          [
+            "cup containing yellow paint",
+            1
+          ],
+          [
+            "door",
+            1
+          ],
+          [
+            "flower pot 8",
+            1
+          ],
+          [
+            "green box",
+            1
+          ],
+          [
+            "greenhouse",
+            1
+          ],
+          [
+            "jug",
+            1
+          ],
+          [
+            "kitchen",
+            1
+          ],
+          [
+            "object",
+            1
+          ],
+          [
+            "outside",
+            1
+          ],
+          [
+            "potato",
+            1
+          ],
+          [
+            "the agent",
+            1
+          ],
+          [
+            "yellow box",
+            1
+          ]
+        ],
+        "2": [
+          [
+            "bathroom",
+            1
+          ]
+        ]
+      },
+      "accepted_focus_rooms": [
+        [
+          "unknown",
+          6
+        ],
+        [
+          "outside",
+          4
+        ],
+        [
+          "greenhouse",
+          1
+        ]
+      ],
+      "rewarded_destinations": [
+        [
+          "hallway",
+          4
+        ],
+        [
+          "greenhouse",
+          3
+        ],
+        [
+          "living room",
+          2
+        ],
+        [
+          "bathroom",
+          1
+        ],
+        [
+          "bedroom",
+          1
+        ],
+        [
+          "kitchen",
+          1
+        ],
+        [
+          "the art studio",
+          1
+        ],
+        [
+          "the kitchen",
+          1
+        ],
+        [
+          "the workshop",
+          1
+        ],
+        [
+          "workshop",
+          1
+        ]
+      ],
+      "rewarded_moves": [],
+      "rewarded_pickups": [
+        [
+          "pick up blue jay",
+          1
+        ],
+        [
+          "pick up blue jay egg",
+          1
+        ]
+      ],
+      "unsuccessful_focus": [],
+      "delivery_refused": [],
+      "best_skeletons": [
+        {
+          "episode_key": "find-animal:v118:r0",
+          "final_score": 83.0,
+          "num_steps": 30,
+          "actions": [
+            "focus on blue jay egg",
+            "pick up blue jay egg",
+            "go to greenhouse",
+            "go to workshop"
+          ]
+        },
+        {
+          "episode_key": "find-animal:v103:r0",
+          "final_score": 75.0,
+          "num_steps": 30,
+          "actions": [
+            "go outside",
+            "focus on blue jay egg",
+            "go to living room"
+          ]
+        },
+        {
+          "episode_key": "find-animal:v118:r1",
+          "final_score": 75.0,
+          "num_steps": 30,
+          "actions": [
+            "focus on blue jay egg",
+            "pick up blue jay",
+            "go to greenhouse"
+          ]
+        }
+      ]
+    },
+    "find-living-thing": {
+      "episodes": 80,
+      "completed": 1,
+      "wrong_focus": 71,
+      "max_step": 8,
+      "accepted_focus": [
+        [
+          "adult apple tree",
+          4
+        ],
+        [
+          "blue jay",
+          2
+        ],
+        [
+          "baby wolf",
+          1
+        ],
+        [
+          "butterfly egg",
+          1
+        ],
+        [
+          "egg frog",
+          1
+        ],
+        [
+          "frog egg",
+          1
+        ]
+      ],
+      "accepted_focus_by_order": {
+        "1": [
+          [
+            "adult apple tree",
+            4
+          ],
+          [
+            "blue jay",
+            2
+          ],
+          [
+            "baby wolf",
+            1
+          ],
+          [
+            "butterfly egg",
+            1
+          ],
+          [
+            "frog egg",
+            1
+          ]
+        ],
+        "2": [
+          [
+            "egg frog",
+            1
+          ]
+        ]
+      },
+      "rejected_focus": [
+        [
+          "agent",
+          9
+        ],
+        [
+          "air",
+          9
+        ],
+        [
+          "bed",
+          5
+        ],
+        [
+          "banana",
+          4
+        ],
+        [
+          "bee hive",
+          4
+        ],
+        [
+          "substance in toilet",
+          4
+        ],
+        [
+          "greenhouse",
+          3
+        ],
+        [
+          "painting",
+          3
+        ],
+        [
+          "bowl",
+          2
+        ],
+        [
+          "closet",
+          2
+        ],
+        [
+          "drawing",
+          2
+        ],
+        [
+          "hallway",
+          2
+        ],
+        [
+          "kitchen",
+          2
+        ],
+        [
+          "sink",
+          2
+        ],
+        [
+          "toilet",
+          2
+        ],
+        [
+          "apple",
+          1
+        ],
+        [
+          "battery",
+          1
+        ],
+        [
+          "couch",
+          1
+        ],
+        [
+          "cup containing nothing",
+          1
+        ],
+        [
+          "cup containing yellow paint",
+          1
+        ],
+        [
+          "cupboard",
+          1
+        ],
+        [
+          "door to living room",
+          1
+        ],
+        [
+          "flower pot 2",
+          1
+        ],
+        [
+          "flower pot 5",
+          1
+        ],
+        [
+          "freezer",
+          1
+        ],
+        [
+          "ground",
+          1
+        ],
+        [
+          "living room",
+          1
+        ],
+        [
+          "object",
+          1
+        ],
+        [
+          "picture",
+          1
+        ],
+        [
+          "table",
+          1
+        ],
+        [
+          "yellow box",
+          1
+        ]
+      ],
+      "rejected_focus_by_order": {
+        "1": [
+          [
+            "agent",
+            9
+          ],
+          [
+            "air",
+            9
+          ],
+          [
+            "bed",
+            5
+          ],
+          [
+            "banana",
+            4
+          ],
+          [
+            "bee hive",
+            4
+          ],
+          [
+            "substance in toilet",
+            4
+          ],
+          [
+            "greenhouse",
+            3
+          ],
+          [
+            "painting",
+            3
+          ],
+          [
+            "bowl",
+            2
+          ],
+          [
+            "closet",
+            2
+          ],
+          [
+            "drawing",
+            2
+          ],
+          [
+            "hallway",
+            2
+          ],
+          [
+            "kitchen",
+            2
+          ],
+          [
+            "sink",
+            2
+          ],
+          [
+            "toilet",
+            2
+          ],
+          [
+            "apple",
+            1
+          ],
+          [
+            "battery",
+            1
+          ],
+          [
+            "couch",
+            1
+          ],
+          [
+            "cup containing nothing",
+            1
+          ],
+          [
+            "cup containing yellow paint",
+            1
+          ],
+          [
+            "cupboard",
+            1
+          ],
+          [
+            "door to living room",
+            1
+          ],
+          [
+            "flower pot 2",
+            1
+          ],
+          [
+            "flower pot 5",
+            1
+          ],
+          [
+            "freezer",
+            1
+          ],
+          [
+            "ground",
+            1
+          ],
+          [
+            "living room",
+            1
+          ],
+          [
+            "object",
+            1
+          ],
+          [
+            "picture",
+            1
+          ],
+          [
+            "table",
+            1
+          ],
+          [
+            "yellow box",
+            1
+          ]
+        ],
+        "2": []
+      },
+      "accepted_focus_rooms": [
+        [
+          "greenhouse",
+          4
+        ],
+        [
+          "unknown",
+          3
+        ],
+        [
+          "outside",
+          2
+        ],
+        [
+          "kitchen",
+          1
+        ]
+      ],
+      "rewarded_destinations": [
+        [
+          "greenhouse",
+          5
+        ],
+        [
+          "hallway",
+          2
+        ],
+        [
+          "kitchen",
+          2
+        ],
+        [
+          "door to bedroom",
+          1
+        ],
+        [
+          "door to kitchen",
+          1
+        ],
+        [
+          "living room",
+          1
+        ],
+        [
+          "the living room",
+          1
+        ]
+      ],
+      "rewarded_moves": [],
+      "rewarded_pickups": [
+        [
+          "pick up baby baby wolf",
+          1
+        ],
+        [
+          "pick up blue jay",
+          1
+        ],
+        [
+          "pick up egg frog",
+          1
+        ]
+      ],
+      "unsuccessful_focus": [],
+      "delivery_refused": [],
+      "best_skeletons": [
+        {
+          "episode_key": "find-living-thing:v65:r0",
+          "final_score": 100.0,
+          "num_steps": 14,
+          "actions": [
+            "go outside",
+            "focus on frog egg",
+            "pick up egg frog",
+            "move to kitchen",
+            "focus on egg frog"
+          ]
+        },
+        {
+          "episode_key": "find-living-thing:v132:r1",
+          "final_score": 75.0,
+          "num_steps": 30,
+          "actions": [
+            "go to greenhouse",
+            "focus on adult apple tree",
+            "go to living room"
+          ]
+        },
+        {
+          "episode_key": "find-living-thing:v29:r0",
+          "final_score": 75.0,
+          "num_steps": 30,
+          "actions": [
+            "focus on blue jay",
+            "pick up blue jay",
+            "go to kitchen"
+          ]
+        }
+      ]
+    },
+    "find-non-living-thing": {
+      "episodes": 80,
+      "completed": 10,
+      "wrong_focus": 0,
+      "max_step": 70,
+      "accepted_focus": [
+        [
+          "air",
+          17
+        ],
+        [
+          "battery",
+          8
+        ],
+        [
+          "glass jar",
+          7
+        ],
+        [
+          "drawing",
+          3
+        ],
+        [
+          "ground",
+          3
+        ],
+        [
+          "painting",
+          3
+        ],
+        [
+          "table",
+          3
+        ],
+        [
+          "axe",
+          2
+        ],
+        [
+          "chair",
+          2
+        ],
+        [
+          "couch",
+          2
+        ],
+        [
+          "cup",
+          2
+        ],
+        [
+          "cup containing blue paint",
+          2
+        ],
+        [
+          "cupboard",
+          2
+        ],
+        [
+          "desk",
+          2
+        ],
+        [
+          "finger painting",
+          2
+        ],
+        [
+          "jug",
+          2
+        ],
+        [
+          "red box",
+          2
+        ],
+        [
+          "shovel",
+          2
+        ],
+        [
+          "bed",
+          1
+        ],
+        [
+          "book",
+          1
+        ],
+        [
+          "cloth sittable",
+          1
+        ],
+        [
+          "counter",
+          1
+        ],
+        [
+          "cup containing nothing",
+          1
+        ],
+        [
+          "cup containing red paint",
+          1
+        ],
+        [
+          "cup containing yellow paint",
+          1
+        ],
+        [
+          "fire pit",
+          1
+        ],
+        [
+          "flower pot 1",
+          1
+        ],
+        [
+          "lighter",
+          1
+        ],
+        [
+          "orange box",
+          1
+        ],
+        [
+          "orange light bulb",
+          1
+        ],
+        [
+          "steel table",
+          1
+        ],
+        [
+          "the jug",
+          1
+        ],
+        [
+          "wood",
+          1
+        ],
+        [
+          "yellow box",
+          1
+        ]
+      ],
+      "accepted_focus_by_order": {
+        "1": [
+          [
+            "air",
+            17
+          ],
+          [
+            "battery",
+            7
+          ],
+          [
+            "glass jar",
+            7
+          ],
+          [
+            "drawing",
+            3
+          ],
+          [
+            "ground",
+            3
+          ],
+          [
+            "painting",
+            3
+          ],
+          [
+            "table",
+            3
+          ],
+          [
+            "axe",
+            2
+          ],
+          [
+            "couch",
+            2
+          ],
+          [
+            "cup",
+            2
+          ],
+          [
+            "cup containing blue paint",
+            2
+          ],
+          [
+            "cupboard",
+            2
+          ],
+          [
+            "desk",
+            2
+          ],
+          [
+            "finger painting",
+            2
+          ],
+          [
+            "jug",
+            2
+          ],
+          [
+            "red box",
+            2
+          ],
+          [
+            "shovel",
+            2
+          ],
+          [
+            "bed",
+            1
+          ],
+          [
+            "book",
+            1
+          ],
+          [
+            "chair",
+            1
+          ],
+          [
+            "cloth sittable",
+            1
+          ],
+          [
+            "counter",
+            1
+          ],
+          [
+            "cup containing nothing",
+            1
+          ],
+          [
+            "cup containing red paint",
+            1
+          ],
+          [
+            "cup containing yellow paint",
+            1
+          ],
+          [
+            "fire pit",
+            1
+          ],
+          [
+            "flower pot 1",
+            1
+          ],
+          [
+            "lighter",
+            1
+          ],
+          [
+            "orange box",
+            1
+          ],
+          [
+            "orange light bulb",
+            1
+          ],
+          [
+            "steel table",
+            1
+          ],
+          [
+            "the jug",
+            1
+          ],
+          [
+            "wood",
+            1
+          ],
+          [
+            "yellow box",
+            1
+          ]
+        ],
+        "2": [
+          [
+            "battery",
+            1
+          ],
+          [
+            "chair",
+            1
+          ]
+        ]
+      },
+      "rejected_focus": [],
+      "rejected_focus_by_order": {
+        "1": [],
+        "2": []
+      },
+      "accepted_focus_rooms": [
+        [
+          "art studio",
+          15
+        ],
+        [
+          "kitchen",
+          12
+        ],
+        [
+          "living room",
+          10
+        ],
+        [
+          "workshop",
+          10
+        ],
+        [
+          "hallway",
+          8
+        ],
+        [
+          "greenhouse",
+          7
+        ],
+        [
+          "bathroom",
+          6
+        ],
+        [
+          "bedroom",
+          5
+        ],
+        [
+          "unknown",
+          5
+        ],
+        [
+          "outside",
+          3
+        ],
+        [
+          "foundry",
+          1
+        ]
+      ],
+      "rewarded_destinations": [
+        [
+          "hallway",
+          10
+        ],
+        [
+          "bedroom",
+          8
+        ],
+        [
+          "kitchen",
+          7
+        ],
+        [
+          "workshop",
+          5
+        ],
+        [
+          "the bathroom",
+          2
+        ],
+        [
+          "bathroom",
+          1
+        ],
+        [
+          "door to living room",
+          1
+        ],
+        [
+          "greenhouse",
+          1
+        ],
+        [
+          "the hallway",
+          1
+        ],
+        [
+          "the kitchen",
+          1
+        ]
+      ],
+      "rewarded_moves": [
+        [
+          "move battery to purple box",
+          2
+        ],
+        [
+          "move battery to blue box",
+          1
+        ],
+        [
+          "move battery to red box",
+          1
+        ],
+        [
+          "move cup containing nothing in kitchen to yellow box",
+          1
+        ],
+        [
+          "move glass cup to green box",
+          1
+        ],
+        [
+          "move glass jar to green box",
+          1
+        ],
+        [
+          "move glass jar to purple box",
+          1
+        ],
+        [
+          "move steel table to yellow box",
+          1
+        ]
+      ],
+      "rewarded_pickups": [
+        [
+          "pick up battery",
+          1
+        ],
+        [
+          "pick up glass jar",
+          1
+        ],
+        [
+          "pick up orange light bulb",
+          1
+        ],
+        [
+          "pick up painting",
+          1
+        ]
+      ],
+      "unsuccessful_focus": [
+        [
+          "hallway",
+          10
+        ],
+        [
+          "sink",
+          9
+        ],
+        [
+          "bathtub",
+          5
+        ],
+        [
+          "kitchen",
+          3
+        ],
+        [
+          "door to kitchen",
+          2
+        ],
+        [
+          "bathroom",
+          1
+        ],
+        [
+          "bedroom",
+          1
+        ],
+        [
+          "bedroom door",
+          1
+        ],
+        [
+          "door",
+          1
+        ],
+        [
+          "foundry",
+          1
+        ],
+        [
+          "fridge",
+          1
+        ],
+        [
+          "outside",
+          1
+        ],
+        [
+          "toilet",
+          1
+        ]
+      ],
+      "delivery_refused": [
+        [
+          "red box",
+          3
+        ],
+        [
+          "orange box",
+          1
+        ]
+      ],
+      "best_skeletons": [
+        {
+          "episode_key": "find-non-living-thing:v1:r1",
+          "final_score": 100.0,
+          "num_steps": 4,
+          "actions": [
+            "go to hallway",
+            "go to kitchen",
+            "focus on cup",
+            "move glass cup to green box"
+          ]
+        },
+        {
+          "episode_key": "find-non-living-thing:v84:r1",
+          "final_score": 100.0,
+          "num_steps": 5,
+          "actions": [
+            "focus on battery",
+            "move battery to red box"
+          ]
+        },
+        {
+          "episode_key": "find-non-living-thing:v5:r1",
+          "final_score": 100.0,
+          "num_steps": 7,
+          "actions": [
+            "go hallway",
+            "go kitchen",
+            "focus on glass jar",
+            "move glass jar to purple box"
+          ]
+        }
+      ]
+    },
+    "find-plant": {
+      "episodes": 80,
+      "completed": 0,
+      "wrong_focus": 69,
+      "max_step": 11,
+      "accepted_focus": [
+        [
+          "adult banana tree",
+          4
+        ],
+        [
+          "adult apple tree",
+          3
+        ],
+        [
+          "adult cherry tree",
+          1
+        ],
+        [
+          "adult pea plant",
+          1
+        ],
+        [
+          "adult peach tree",
+          1
+        ],
+        [
+          "pea plant",
+          1
+        ]
+      ],
+      "accepted_focus_by_order": {
+        "1": [
+          [
+            "adult banana tree",
+            4
+          ],
+          [
+            "adult apple tree",
+            3
+          ],
+          [
+            "adult cherry tree",
+            1
+          ],
+          [
+            "adult pea plant",
+            1
+          ],
+          [
+            "adult peach tree",
+            1
+          ],
+          [
+            "pea plant",
+            1
+          ]
+        ],
+        "2": []
+      },
+      "rejected_focus": [
+        [
+          "flower pot 1",
+          5
+        ],
+        [
+          "flower pot 5",
+          4
+        ],
+        [
+          "bowl",
+          3
+        ],
+        [
+          "flower pot 2",
+          3
+        ],
+        [
+          "flower pot 3",
+          3
+        ],
+        [
+          "greenhouse",
+          3
+        ],
+        [
+          "ground",
+          3
+        ],
+        [
+          "wood",
+          3
+        ],
+        [
+          "agent",
+          2
+        ],
+        [
+          "art studio",
+          2
+        ],
+        [
+          "banana",
+          2
+        ],
+        [
+          "bathroom",
+          2
+        ],
+        [
+          "door",
+          2
+        ],
+        [
+          "flower pot 4",
+          2
+        ],
+        [
+          "green light bulb",
+          2
+        ],
+        [
+          "hallway",
+          2
+        ],
+        [
+          "object",
+          2
+        ],
+        [
+          "the kitchen",
+          2
+        ],
+        [
+          "air",
+          1
+        ],
+        [
+          "blue box",
+          1
+        ],
+        [
+          "closet",
+          1
+        ],
+        [
+          "couch",
+          1
+        ],
+        [
+          "counter",
+          1
+        ],
+        [
+          "cup",
+          1
+        ],
+        [
+          "cupboard",
+          1
+        ],
+        [
+          "desk",
+          1
+        ],
+        [
+          "door to greenhouse",
+          1
+        ],
+        [
+          "door to the workshop",
+          1
+        ],
+        [
+          "drawing",
+          1
+        ],
+        [
+          "flower pot 8",
+          1
+        ],
+        [
+          "giant tortoise egg",
+          1
+        ],
+        [
+          "glass jar",
+          1
+        ],
+        [
+          "jug",
+          1
+        ],
+        [
+          "painting",
+          1
+        ],
+        [
+          "sink",
+          1
+        ],
+        [
+          "substance in flower pot 2",
+          1
+        ],
+        [
+          "table",
+          1
+        ],
+        [
+          "the bowl",
+          1
+        ],
+        [
+          "toilet",
+          1
+        ],
+        [
+          "yellow box",
+          1
+        ]
+      ],
+      "rejected_focus_by_order": {
+        "1": [
+          [
+            "flower pot 1",
+            5
+          ],
+          [
+            "flower pot 5",
+            4
+          ],
+          [
+            "bowl",
+            3
+          ],
+          [
+            "flower pot 2",
+            3
+          ],
+          [
+            "flower pot 3",
+            3
+          ],
+          [
+            "greenhouse",
+            3
+          ],
+          [
+            "ground",
+            3
+          ],
+          [
+            "wood",
+            3
+          ],
+          [
+            "agent",
+            2
+          ],
+          [
+            "art studio",
+            2
+          ],
+          [
+            "banana",
+            2
+          ],
+          [
+            "bathroom",
+            2
+          ],
+          [
+            "door",
+            2
+          ],
+          [
+            "flower pot 4",
+            2
+          ],
+          [
+            "green light bulb",
+            2
+          ],
+          [
+            "hallway",
+            2
+          ],
+          [
+            "object",
+            2
+          ],
+          [
+            "the kitchen",
+            2
+          ],
+          [
+            "air",
+            1
+          ],
+          [
+            "blue box",
+            1
+          ],
+          [
+            "closet",
+            1
+          ],
+          [
+            "couch",
+            1
+          ],
+          [
+            "counter",
+            1
+          ],
+          [
+            "cup",
+            1
+          ],
+          [
+            "cupboard",
+            1
+          ],
+          [
+            "desk",
+            1
+          ],
+          [
+            "door to greenhouse",
+            1
+          ],
+          [
+            "door to the workshop",
+            1
+          ],
+          [
+            "drawing",
+            1
+          ],
+          [
+            "flower pot 8",
+            1
+          ],
+          [
+            "giant tortoise egg",
+            1
+          ],
+          [
+            "glass jar",
+            1
+          ],
+          [
+            "jug",
+            1
+          ],
+          [
+            "painting",
+            1
+          ],
+          [
+            "sink",
+            1
+          ],
+          [
+            "substance in flower pot 2",
+            1
+          ],
+          [
+            "table",
+            1
+          ],
+          [
+            "the bowl",
+            1
+          ],
+          [
+            "toilet",
+            1
+          ],
+          [
+            "yellow box",
+            1
+          ]
+        ],
+        "2": []
+      },
+      "accepted_focus_rooms": [
+        [
+          "greenhouse",
+          11
+        ]
+      ],
+      "rewarded_destinations": [
+        [
+          "greenhouse",
+          12
+        ],
+        [
+          "bathroom",
+          2
+        ],
+        [
+          "bedroom",
+          1
+        ],
+        [
+          "hallway",
+          1
+        ],
+        [
+          "kitchen",
+          1
+        ],
+        [
+          "the kitchen",
+          1
+        ]
+      ],
+      "rewarded_moves": [],
+      "rewarded_pickups": [
+        [
+          "pick up pea",
+          1
+        ],
+        [
+          "pick up pea plant",
+          1
+        ]
+      ],
+      "unsuccessful_focus": [],
+      "delivery_refused": [],
+      "best_skeletons": [
+        {
+          "episode_key": "find-plant:v19:r0",
+          "final_score": 75.0,
+          "num_steps": 30,
+          "actions": [
+            "focus on pea plant",
+            "pick up pea",
+            "go hallway"
+          ]
+        },
+        {
+          "episode_key": "find-plant:v29:r0",
+          "final_score": 75.0,
+          "num_steps": 30,
+          "actions": [
+            "go to greenhouse",
+            "focus on adult pea plant",
+            "pick up pea plant"
+          ]
+        },
+        {
+          "episode_key": "find-plant:v39:r1",
+          "final_score": 75.0,
+          "num_steps": 30,
+          "actions": [
+            "go to greenhouse",
+            "focus on adult banana tree",
+            "go to bathroom"
+          ]
+        }
+      ]
+    }
+  },
+  "rendered_sha256": {
+    "lifespan-longest-lived-then-shortest-lived": "b0ebd75343fdecbf9d1d6f3dc93f4f9c1604acf77d7763a25d8e5e82337dafda",
+    "lifespan-longest-lived": "2e02d3065c0952148e627df51479c3c16efabb7d22016dc25ab3c146b7c038e9",
+    "lifespan-shortest-lived": "5ece84fb03b6f81053b67ae624e890f2828c6734cdddc94a9d5cdfcc971b7c17",
+    "find-animal": "c496237dff8ab12feebc4441bcf68c5c3031facba4fef31ea560d2f1add4d144",
+    "find-living-thing": "34d6e077776cdbdfc63ea608a50b39c08451cae05f180684a941098eabd1bb07",
+    "find-non-living-thing": "b14c0c252b2e1f84d55c8475d8f894de74bc9a69f9fa91b4db499de45f6b4f04",
+    "find-plant": "e1966dd780a54b3aa526630aca9314263aa2c733c1c94a665f062a66ee0cf168"
+  }
+}

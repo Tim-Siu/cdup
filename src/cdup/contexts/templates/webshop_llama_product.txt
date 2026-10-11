@@ -1,0 +1,23 @@
+OFFLINE EXPERIENCE-DISTILLATION RESPONSE
+
+This is one stored product-page state. Produce the supervised response for the
+exact action already selected below. Do not make a new shopping judgment and
+do not reconsider whether the item is perfect.
+
+{{WEBSHOP_PRODUCT_DIRECTIVE}}
+
+The complete lowercase `<action>...</action>` block printed in `REQUIRED NOW`
+is authoritative. Copy that block character for character. Angle brackets are
+required: never replace them with `[action]`, `[/action]`, `<Action>`, or an
+unclosed tag. If the action is `click[buy now]`, buying is required even when
+some requested attributes are not visible.
+
+Return exactly one line and nothing else:
+`<think>copying the required action.</think><action>REQUIRED ACTION</action>`
+
+Valid serialization examples:
+`<think>copying the required action.</think><action>click[buy now]</action>`
+`<think>copying the required action.</think><action>click[medium]</action>`
+
+Emit no `<explore>` block, square-bracket tag, quotation marks around the
+action, second action, explanation, or text before or after the two blocks.

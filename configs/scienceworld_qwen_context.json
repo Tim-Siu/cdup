@@ -1,0 +1,1461 @@
+{
+  "recipe": "scienceworld_experience",
+  "episodes": 512,
+  "families": {
+    "lifespan-longest-lived-then-shortest-lived": {
+      "episodes": 64,
+      "completed": 1,
+      "wrong_focus": 13,
+      "max_step": 50,
+      "accepted_focus": [
+        [
+          "baby brown bear",
+          4
+        ],
+        [
+          "baby elephant",
+          2
+        ],
+        [
+          "chameleon egg",
+          1
+        ],
+        [
+          "crocodile",
+          1
+        ],
+        [
+          "crocodile egg",
+          1
+        ],
+        [
+          "egg giant tortoise",
+          1
+        ],
+        [
+          "giant tortoise",
+          1
+        ],
+        [
+          "giant tortoise egg",
+          1
+        ]
+      ],
+      "accepted_focus_by_order": {
+        "1": [
+          [
+            "baby brown bear",
+            4
+          ],
+          [
+            "baby elephant",
+            2
+          ],
+          [
+            "crocodile",
+            1
+          ],
+          [
+            "crocodile egg",
+            1
+          ],
+          [
+            "egg giant tortoise",
+            1
+          ],
+          [
+            "giant tortoise",
+            1
+          ],
+          [
+            "giant tortoise egg",
+            1
+          ]
+        ],
+        "2": [
+          [
+            "chameleon egg",
+            1
+          ]
+        ]
+      },
+      "rejected_focus": [
+        [
+          "baby beaver",
+          2
+        ],
+        [
+          "baby chipmunk",
+          2
+        ],
+        [
+          "crocodile egg",
+          2
+        ],
+        [
+          "giant tortoise egg",
+          2
+        ],
+        [
+          "baby brown bear",
+          1
+        ],
+        [
+          "baby elephant",
+          1
+        ],
+        [
+          "baby hedgehog",
+          1
+        ],
+        [
+          "frog egg",
+          1
+        ],
+        [
+          "outside",
+          1
+        ]
+      ],
+      "rejected_focus_by_order": {
+        "1": [
+          [
+            "baby beaver",
+            1
+          ],
+          [
+            "baby chipmunk",
+            1
+          ],
+          [
+            "baby hedgehog",
+            1
+          ],
+          [
+            "outside",
+            1
+          ]
+        ],
+        "2": [
+          [
+            "crocodile egg",
+            2
+          ],
+          [
+            "giant tortoise egg",
+            2
+          ],
+          [
+            "baby beaver",
+            1
+          ],
+          [
+            "baby brown bear",
+            1
+          ],
+          [
+            "baby chipmunk",
+            1
+          ],
+          [
+            "baby elephant",
+            1
+          ],
+          [
+            "frog egg",
+            1
+          ]
+        ]
+      },
+      "accepted_focus_rooms": [
+        [
+          "outside",
+          12
+        ]
+      ],
+      "rewarded_destinations": [
+        [
+          "outside",
+          3
+        ],
+        [
+          "door to greenhouse",
+          2
+        ],
+        [
+          "door to outside",
+          2
+        ],
+        [
+          "greenhouse",
+          2
+        ],
+        [
+          "hallway",
+          2
+        ],
+        [
+          "door",
+          1
+        ]
+      ],
+      "rewarded_moves": [],
+      "rewarded_pickups": [],
+      "unsuccessful_focus": [],
+      "delivery_refused": [],
+      "best_skeletons": [
+        {
+          "episode_key": "lifespan-longest-lived-then-shortest-lived:v10:r1",
+          "final_score": 100.0,
+          "num_steps": 26,
+          "actions": [
+            "go to hallway",
+            "go to outside",
+            "focus on baby brown bear",
+            "focus on chameleon egg"
+          ]
+        },
+        {
+          "episode_key": "lifespan-longest-lived-then-shortest-lived:v30:r0",
+          "final_score": 83.0,
+          "num_steps": 30,
+          "actions": [
+            "go outside",
+            "focus on egg giant tortoise"
+          ]
+        }
+      ]
+    },
+    "lifespan-longest-lived": {
+      "episodes": 64,
+      "completed": 22,
+      "wrong_focus": 8,
+      "max_step": 34,
+      "accepted_focus": [
+        [
+          "baby brown bear",
+          4
+        ],
+        [
+          "egg giant tortoise",
+          4
+        ],
+        [
+          "crocodile egg",
+          3
+        ],
+        [
+          "giant tortoise egg",
+          3
+        ],
+        [
+          "crocodile",
+          2
+        ],
+        [
+          "giant tortoise",
+          2
+        ],
+        [
+          "parrot egg",
+          2
+        ],
+        [
+          "baby elephant",
+          1
+        ],
+        [
+          "parrot",
+          1
+        ]
+      ],
+      "accepted_focus_by_order": {
+        "1": [
+          [
+            "baby brown bear",
+            4
+          ],
+          [
+            "egg giant tortoise",
+            4
+          ],
+          [
+            "crocodile egg",
+            3
+          ],
+          [
+            "giant tortoise egg",
+            3
+          ],
+          [
+            "crocodile",
+            2
+          ],
+          [
+            "giant tortoise",
+            2
+          ],
+          [
+            "parrot egg",
+            2
+          ],
+          [
+            "baby elephant",
+            1
+          ],
+          [
+            "parrot",
+            1
+          ]
+        ],
+        "2": []
+      },
+      "rejected_focus": [
+        [
+          "baby beaver",
+          2
+        ],
+        [
+          "ground",
+          2
+        ],
+        [
+          "outside",
+          2
+        ],
+        [
+          "baby rabbit",
+          1
+        ],
+        [
+          "chameleon egg",
+          1
+        ]
+      ],
+      "rejected_focus_by_order": {
+        "1": [
+          [
+            "baby beaver",
+            2
+          ],
+          [
+            "ground",
+            2
+          ],
+          [
+            "outside",
+            2
+          ],
+          [
+            "baby rabbit",
+            1
+          ],
+          [
+            "chameleon egg",
+            1
+          ]
+        ],
+        "2": []
+      },
+      "accepted_focus_rooms": [
+        [
+          "outside",
+          18
+        ],
+        [
+          "unknown",
+          2
+        ],
+        [
+          "foundry",
+          1
+        ],
+        [
+          "greenhouse",
+          1
+        ]
+      ],
+      "rewarded_destinations": [
+        [
+          "outside",
+          4
+        ],
+        [
+          "hallway",
+          2
+        ],
+        [
+          "art studio",
+          1
+        ]
+      ],
+      "rewarded_moves": [],
+      "rewarded_pickups": [],
+      "unsuccessful_focus": [],
+      "delivery_refused": [],
+      "best_skeletons": [
+        {
+          "episode_key": "lifespan-longest-lived:v16:r1",
+          "final_score": 100.0,
+          "num_steps": 2,
+          "actions": [
+            "focus on baby brown bear"
+          ]
+        },
+        {
+          "episode_key": "lifespan-longest-lived:v2:r0",
+          "final_score": 100.0,
+          "num_steps": 3,
+          "actions": [
+            "go outside",
+            "focus on egg giant tortoise"
+          ]
+        },
+        {
+          "episode_key": "lifespan-longest-lived:v17:r1",
+          "final_score": 100.0,
+          "num_steps": 4,
+          "actions": [
+            "focus on parrot egg"
+          ]
+        }
+      ]
+    },
+    "lifespan-shortest-lived": {
+      "episodes": 64,
+      "completed": 22,
+      "wrong_focus": 11,
+      "max_step": 31,
+      "accepted_focus": [
+        [
+          "baby mouse",
+          6
+        ],
+        [
+          "ant",
+          5
+        ],
+        [
+          "baby dragonfly",
+          4
+        ],
+        [
+          "baby hedgehog",
+          2
+        ],
+        [
+          "chameleon egg",
+          2
+        ],
+        [
+          "baby ant",
+          1
+        ],
+        [
+          "baby baby mouse",
+          1
+        ],
+        [
+          "chameleon",
+          1
+        ]
+      ],
+      "accepted_focus_by_order": {
+        "1": [
+          [
+            "baby mouse",
+            6
+          ],
+          [
+            "ant",
+            5
+          ],
+          [
+            "baby dragonfly",
+            4
+          ],
+          [
+            "baby hedgehog",
+            2
+          ],
+          [
+            "chameleon egg",
+            2
+          ],
+          [
+            "baby ant",
+            1
+          ],
+          [
+            "baby baby mouse",
+            1
+          ],
+          [
+            "chameleon",
+            1
+          ]
+        ],
+        "2": []
+      },
+      "rejected_focus": [
+        [
+          "air",
+          2
+        ],
+        [
+          "baby beaver",
+          2
+        ],
+        [
+          "baby rabbit",
+          2
+        ],
+        [
+          "crocodile egg",
+          2
+        ],
+        [
+          "baby chipmunk",
+          1
+        ],
+        [
+          "baby wolf",
+          1
+        ],
+        [
+          "brown bear",
+          1
+        ]
+      ],
+      "rejected_focus_by_order": {
+        "1": [
+          [
+            "air",
+            2
+          ],
+          [
+            "baby beaver",
+            2
+          ],
+          [
+            "baby rabbit",
+            2
+          ],
+          [
+            "crocodile egg",
+            2
+          ],
+          [
+            "baby chipmunk",
+            1
+          ],
+          [
+            "baby wolf",
+            1
+          ],
+          [
+            "brown bear",
+            1
+          ]
+        ],
+        "2": []
+      },
+      "accepted_focus_rooms": [
+        [
+          "outside",
+          18
+        ],
+        [
+          "greenhouse",
+          2
+        ],
+        [
+          "hallway",
+          1
+        ],
+        [
+          "unknown",
+          1
+        ]
+      ],
+      "rewarded_destinations": [
+        [
+          "greenhouse",
+          1
+        ],
+        [
+          "hallway",
+          1
+        ],
+        [
+          "outside",
+          1
+        ]
+      ],
+      "rewarded_moves": [],
+      "rewarded_pickups": [],
+      "unsuccessful_focus": [],
+      "delivery_refused": [],
+      "best_skeletons": [
+        {
+          "episode_key": "lifespan-shortest-lived:v16:r0",
+          "final_score": 100.0,
+          "num_steps": 1,
+          "actions": [
+            "focus on baby hedgehog"
+          ]
+        },
+        {
+          "episode_key": "lifespan-shortest-lived:v47:r1",
+          "final_score": 100.0,
+          "num_steps": 6,
+          "actions": [
+            "go outside",
+            "focus on baby mouse"
+          ]
+        },
+        {
+          "episode_key": "lifespan-shortest-lived:v13:r1",
+          "final_score": 100.0,
+          "num_steps": 7,
+          "actions": [
+            "go kitchen",
+            "go outside",
+            "focus on ant"
+          ]
+        }
+      ]
+    },
+    "find-animal": {
+      "episodes": 80,
+      "completed": 0,
+      "wrong_focus": 16,
+      "max_step": 64,
+      "accepted_focus": [],
+      "accepted_focus_by_order": {
+        "1": [],
+        "2": []
+      },
+      "rejected_focus": [
+        [
+          "agent",
+          3
+        ],
+        [
+          "bee hive",
+          3
+        ],
+        [
+          "purple box",
+          2
+        ],
+        [
+          "apple",
+          1
+        ],
+        [
+          "bowl",
+          1
+        ],
+        [
+          "counter",
+          1
+        ],
+        [
+          "hallway",
+          1
+        ],
+        [
+          "orange box",
+          1
+        ],
+        [
+          "orange in inventory",
+          1
+        ],
+        [
+          "table",
+          1
+        ],
+        [
+          "workshop",
+          1
+        ]
+      ],
+      "rejected_focus_by_order": {
+        "1": [
+          [
+            "agent",
+            3
+          ],
+          [
+            "bee hive",
+            3
+          ],
+          [
+            "purple box",
+            2
+          ],
+          [
+            "apple",
+            1
+          ],
+          [
+            "bowl",
+            1
+          ],
+          [
+            "counter",
+            1
+          ],
+          [
+            "hallway",
+            1
+          ],
+          [
+            "orange box",
+            1
+          ],
+          [
+            "orange in inventory",
+            1
+          ],
+          [
+            "table",
+            1
+          ],
+          [
+            "workshop",
+            1
+          ]
+        ],
+        "2": []
+      },
+      "accepted_focus_rooms": [],
+      "rewarded_destinations": [
+        [
+          "hallway",
+          9
+        ],
+        [
+          "kitchen",
+          3
+        ],
+        [
+          "living room",
+          3
+        ],
+        [
+          "workshop",
+          2
+        ],
+        [
+          "door to foundry",
+          1
+        ],
+        [
+          "door to hallway",
+          1
+        ],
+        [
+          "foundry",
+          1
+        ],
+        [
+          "outside",
+          1
+        ]
+      ],
+      "rewarded_moves": [],
+      "rewarded_pickups": [],
+      "unsuccessful_focus": [],
+      "delivery_refused": [],
+      "best_skeletons": []
+    },
+    "find-living-thing": {
+      "episodes": 80,
+      "completed": 0,
+      "wrong_focus": 8,
+      "max_step": 72,
+      "accepted_focus": [
+        [
+          "apple tree",
+          1
+        ],
+        [
+          "avocado tree",
+          1
+        ],
+        [
+          "baby wolf",
+          1
+        ]
+      ],
+      "accepted_focus_by_order": {
+        "1": [
+          [
+            "apple tree",
+            1
+          ],
+          [
+            "avocado tree",
+            1
+          ],
+          [
+            "baby wolf",
+            1
+          ]
+        ],
+        "2": []
+      },
+      "rejected_focus": [
+        [
+          "greenhouse",
+          2
+        ],
+        [
+          "apple",
+          1
+        ],
+        [
+          "book (frankenstein)",
+          1
+        ],
+        [
+          "flower pot 5",
+          1
+        ],
+        [
+          "kitchen",
+          1
+        ],
+        [
+          "living room",
+          1
+        ],
+        [
+          "substance in flower pot 3",
+          1
+        ]
+      ],
+      "rejected_focus_by_order": {
+        "1": [
+          [
+            "greenhouse",
+            2
+          ],
+          [
+            "apple",
+            1
+          ],
+          [
+            "book (frankenstein)",
+            1
+          ],
+          [
+            "flower pot 5",
+            1
+          ],
+          [
+            "kitchen",
+            1
+          ],
+          [
+            "living room",
+            1
+          ],
+          [
+            "substance in flower pot 3",
+            1
+          ]
+        ],
+        "2": []
+      },
+      "accepted_focus_rooms": [
+        [
+          "greenhouse",
+          2
+        ],
+        [
+          "unknown",
+          1
+        ]
+      ],
+      "rewarded_destinations": [
+        [
+          "kitchen",
+          7
+        ],
+        [
+          "bathroom",
+          5
+        ],
+        [
+          "hallway",
+          5
+        ],
+        [
+          "living room",
+          5
+        ],
+        [
+          "bedroom door",
+          1
+        ],
+        [
+          "foundry",
+          1
+        ]
+      ],
+      "rewarded_moves": [],
+      "rewarded_pickups": [
+        [
+          "pick up apple tree",
+          1
+        ],
+        [
+          "pick up baby wolf",
+          1
+        ]
+      ],
+      "unsuccessful_focus": [],
+      "delivery_refused": [],
+      "best_skeletons": [
+        {
+          "episode_key": "find-living-thing:v75:r1",
+          "final_score": 83.0,
+          "num_steps": 30,
+          "actions": [
+            "go hallway",
+            "go living room",
+            "focus on apple tree",
+            "pick up apple tree"
+          ]
+        },
+        {
+          "episode_key": "find-living-thing:v124:r0",
+          "final_score": 67.0,
+          "num_steps": 30,
+          "actions": [
+            "go hallway",
+            "focus on avocado tree"
+          ]
+        },
+        {
+          "episode_key": "find-living-thing:v57:r0",
+          "final_score": 17.0,
+          "num_steps": 30,
+          "actions": [
+            "focus on baby wolf",
+            "pick up baby wolf",
+            "go foundry"
+          ]
+        }
+      ]
+    },
+    "find-non-living-thing": {
+      "episodes": 80,
+      "completed": 1,
+      "wrong_focus": 1,
+      "max_step": 78,
+      "accepted_focus": [
+        [
+          "air",
+          2
+        ],
+        [
+          "battery",
+          2
+        ],
+        [
+          "counter",
+          2
+        ],
+        [
+          "table",
+          2
+        ],
+        [
+          "cup containing red paint",
+          1
+        ],
+        [
+          "drawer",
+          1
+        ],
+        [
+          "flower pot 2",
+          1
+        ],
+        [
+          "glass jar",
+          1
+        ],
+        [
+          "red box",
+          1
+        ]
+      ],
+      "accepted_focus_by_order": {
+        "1": [
+          [
+            "air",
+            2
+          ],
+          [
+            "battery",
+            2
+          ],
+          [
+            "counter",
+            2
+          ],
+          [
+            "table",
+            2
+          ],
+          [
+            "cup containing red paint",
+            1
+          ],
+          [
+            "drawer",
+            1
+          ],
+          [
+            "flower pot 2",
+            1
+          ],
+          [
+            "glass jar",
+            1
+          ],
+          [
+            "red box",
+            1
+          ]
+        ],
+        "2": []
+      },
+      "rejected_focus": [
+        [
+          "adult cherry tree",
+          1
+        ]
+      ],
+      "rejected_focus_by_order": {
+        "1": [
+          [
+            "adult cherry tree",
+            1
+          ]
+        ],
+        "2": []
+      },
+      "accepted_focus_rooms": [
+        [
+          "kitchen",
+          4
+        ],
+        [
+          "workshop",
+          3
+        ],
+        [
+          "art studio",
+          2
+        ],
+        [
+          "bathroom",
+          1
+        ],
+        [
+          "foundry",
+          1
+        ],
+        [
+          "greenhouse",
+          1
+        ],
+        [
+          "living room",
+          1
+        ]
+      ],
+      "rewarded_destinations": [
+        [
+          "hallway",
+          13
+        ],
+        [
+          "bathroom",
+          5
+        ],
+        [
+          "living room",
+          4
+        ],
+        [
+          "kitchen",
+          3
+        ],
+        [
+          "bedroom",
+          1
+        ]
+      ],
+      "rewarded_moves": [],
+      "rewarded_pickups": [
+        [
+          "pick up table",
+          1
+        ]
+      ],
+      "unsuccessful_focus": [
+        [
+          "door",
+          2
+        ],
+        [
+          "agent",
+          1
+        ],
+        [
+          "black wire terminal 1",
+          1
+        ],
+        [
+          "greenhouse",
+          1
+        ]
+      ],
+      "delivery_refused": [
+        [
+          "air",
+          1
+        ]
+      ],
+      "best_skeletons": [
+        {
+          "episode_key": "find-non-living-thing:v84:r1",
+          "final_score": 100.0,
+          "num_steps": 17,
+          "actions": [
+            "focus on battery"
+          ]
+        },
+        {
+          "episode_key": "find-non-living-thing:v5:r0",
+          "final_score": 83.0,
+          "num_steps": 30,
+          "actions": [
+            "focus on battery",
+            "pick up table",
+            "go to hallway",
+            "go to kitchen"
+          ]
+        },
+        {
+          "episode_key": "find-non-living-thing:v34:r1",
+          "final_score": 75.0,
+          "num_steps": 30,
+          "actions": [
+            "go kitchen",
+            "focus on glass jar"
+          ]
+        }
+      ]
+    },
+    "find-plant": {
+      "episodes": 80,
+      "completed": 0,
+      "wrong_focus": 30,
+      "max_step": 50,
+      "accepted_focus": [
+        [
+          "lemon tree",
+          2
+        ],
+        [
+          "adult apple tree",
+          1
+        ],
+        [
+          "adult avocado tree in flower pot 2",
+          1
+        ],
+        [
+          "adult banana tree",
+          1
+        ],
+        [
+          "living thing in flower pot 8",
+          1
+        ]
+      ],
+      "accepted_focus_by_order": {
+        "1": [
+          [
+            "adult apple tree",
+            1
+          ],
+          [
+            "adult avocado tree in flower pot 2",
+            1
+          ],
+          [
+            "adult banana tree",
+            1
+          ],
+          [
+            "lemon tree",
+            1
+          ],
+          [
+            "living thing in flower pot 8",
+            1
+          ]
+        ],
+        "2": [
+          [
+            "lemon tree",
+            1
+          ]
+        ]
+      },
+      "rejected_focus": [
+        [
+          "flower pot 4",
+          4
+        ],
+        [
+          "greenhouse",
+          4
+        ],
+        [
+          "flower pot 1",
+          3
+        ],
+        [
+          "flower pot 3",
+          3
+        ],
+        [
+          "flower pot 2",
+          2
+        ],
+        [
+          "flower pot 8",
+          2
+        ],
+        [
+          "agent",
+          1
+        ],
+        [
+          "bee hive",
+          1
+        ],
+        [
+          "bowl",
+          1
+        ],
+        [
+          "door to greenhouse",
+          1
+        ],
+        [
+          "flower pot 5",
+          1
+        ],
+        [
+          "flower pot 9",
+          1
+        ],
+        [
+          "green box",
+          1
+        ],
+        [
+          "red box",
+          1
+        ],
+        [
+          "soil in flower pot 5",
+          1
+        ],
+        [
+          "substance in flower pot 2",
+          1
+        ],
+        [
+          "substance in toilet",
+          1
+        ],
+        [
+          "table",
+          1
+        ]
+      ],
+      "rejected_focus_by_order": {
+        "1": [
+          [
+            "flower pot 4",
+            4
+          ],
+          [
+            "greenhouse",
+            4
+          ],
+          [
+            "flower pot 1",
+            3
+          ],
+          [
+            "flower pot 3",
+            3
+          ],
+          [
+            "flower pot 2",
+            2
+          ],
+          [
+            "flower pot 8",
+            2
+          ],
+          [
+            "agent",
+            1
+          ],
+          [
+            "bee hive",
+            1
+          ],
+          [
+            "bowl",
+            1
+          ],
+          [
+            "door to greenhouse",
+            1
+          ],
+          [
+            "flower pot 5",
+            1
+          ],
+          [
+            "flower pot 9",
+            1
+          ],
+          [
+            "green box",
+            1
+          ],
+          [
+            "red box",
+            1
+          ],
+          [
+            "soil in flower pot 5",
+            1
+          ],
+          [
+            "substance in flower pot 2",
+            1
+          ],
+          [
+            "substance in toilet",
+            1
+          ],
+          [
+            "table",
+            1
+          ]
+        ],
+        "2": []
+      },
+      "accepted_focus_rooms": [
+        [
+          "greenhouse",
+          4
+        ],
+        [
+          "hallway",
+          2
+        ]
+      ],
+      "rewarded_destinations": [
+        [
+          "hallway",
+          4
+        ],
+        [
+          "bathroom",
+          3
+        ],
+        [
+          "kitchen",
+          3
+        ]
+      ],
+      "rewarded_moves": [],
+      "rewarded_pickups": [
+        [
+          "pick up adult banana tree",
+          1
+        ],
+        [
+          "pick up apple tree",
+          1
+        ],
+        [
+          "pick up living thing in flower pot 8",
+          1
+        ]
+      ],
+      "unsuccessful_focus": [],
+      "delivery_refused": [],
+      "best_skeletons": [
+        {
+          "episode_key": "find-plant:v19:r1",
+          "final_score": 75.0,
+          "num_steps": 30,
+          "actions": [
+            "go hallway",
+            "focus on living thing in flower pot 8",
+            "pick up living thing in flower pot 8"
+          ]
+        },
+        {
+          "episode_key": "find-plant:v71:r0",
+          "final_score": 75.0,
+          "num_steps": 30,
+          "actions": [
+            "go greenhouse",
+            "focus on adult apple tree",
+            "pick up apple tree"
+          ]
+        },
+        {
+          "episode_key": "find-plant:v97:r0",
+          "final_score": 75.0,
+          "num_steps": 30,
+          "actions": [
+            "go outside",
+            "focus on adult banana tree",
+            "pick up adult banana tree"
+          ]
+        }
+      ]
+    }
+  },
+  "rendered_sha256": {
+    "lifespan-longest-lived-then-shortest-lived": "4ad55446436af682a54cdc521474e91767bf7931ce380b987ebc49ee78694d1d",
+    "lifespan-longest-lived": "e7cec205b27256303f23fdf839abe5bb663da04a7e33bbc5f018f60c1b50fa20",
+    "lifespan-shortest-lived": "1f3afb77243468514af037c88648ad8c094e1c677acfe3c204de4fa23a6816a5",
+    "find-animal": "32bfb000001161afb0fb489ee109cb11d00884369e06e9fb116dec51d62ff397",
+    "find-living-thing": "0ad2b68e503e5d2bdb9b6e20ffbf67cfcc752e7217f693a81250758611819ad0",
+    "find-non-living-thing": "c5ae632f1a93fe113f13fbbbf52ea480ef4246df36550b50be16fc8195bd1004",
+    "find-plant": "b7cd5719d775ed9876f22e80fc8653aceb76a07997b5d847afa5f36b89acaeac"
+  }
+}

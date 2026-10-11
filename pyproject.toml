@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cdup"
+version = "0.1.0"
+description = "Environment-free learning from agent trajectories with bottleneck upsampling"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+dependencies = []
+
+[project.optional-dependencies]
+train = ["torch==2.9.0", "transformers==4.57.6", "accelerate>=1.0"]
+inference = ["openai>=1.0", "numpy>=1.26"]
+data = ["pandas>=2.0", "pyarrow>=15"]
+test = ["pytest>=8"]
+
+[project.scripts]
+cdup = "cdup.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+"cdup.contexts" = ["templates/*.txt"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

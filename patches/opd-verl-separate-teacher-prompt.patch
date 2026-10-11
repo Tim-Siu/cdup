@@ -1,0 +1,25 @@
+diff --git a/verl/verl/workers/fsdp_workers.py b/verl/verl/workers/fsdp_workers.py
+index eae8b2f..b3b4680 100644
+--- a/verl/verl/workers/fsdp_workers.py
++++ b/verl/verl/workers/fsdp_workers.py
+@@ -2585,1 +2585,19 @@
+-        if self._do_switch_chat_template:
++        if self.config.get("use_teacher_prompt", False):
++            if not self._do_switch_chat_template:
++                raise RuntimeError(
++                    "separate teacher-prompt OPD requires model.input_tokenizer"
++                )
++            if self.rank == 0:
++                print(
++                    "Separate teacher-prompt scoring is ENABLED; sampled "
++                    "response token IDs are preserved exactly."
++                )
++            from cdup.training.teacher_prompt import build_teacher_prompt_inputs
++
++            rm_inputs = build_teacher_prompt_inputs(
++                data,
++                self.tokenizer,
++                max_prompt_length=int(self.config.teacher_max_prompt_length),
++            )
++            rm_data = DataProto.from_dict(rm_inputs)
++        elif self._do_switch_chat_template:

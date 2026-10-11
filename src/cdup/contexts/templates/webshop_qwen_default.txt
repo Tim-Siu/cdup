@@ -1,0 +1,25 @@
+Every solved task has the same four-action shape:
+
+`search[...]` -> `click[b...]` -> one `click[option]` for each requested
+attribute -> `click[buy now]`
+
+Reward comes only from `click[buy now]`, and it is partial: the closest
+available option still scores.
+
+Which stage you are in is told to you by the actions listed as available now,
+and the action you take is copied from that list exactly. The text inside
+`click[...]` is one entry from that list and nothing else.
+
+A search page. Your action is one `search[...]` holding four to eight words:
+the product type plus two or three describing words.
+
+A results page, where actions shaped `click[b...]` are listed. Your action is
+one `click[b...]`. Titles are short and leave out most attributes, so a product
+page is the place where an attribute is confirmed.
+
+This task asks for these exact option values: {{WEBSHOP_TASK_OPTION_LEDGER}}.
+
+{{WEBSHOP_PRODUCT_DIRECTIVE}}
+
+In `<think>`, write only which of the four stages you are in and the single
+thing you will click next.

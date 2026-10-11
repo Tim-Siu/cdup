@@ -1,0 +1,20 @@
+Continue the current WebShop task as the same shopping agent. Use the task,
+current product page, current actions, and recent action history to reason about
+what remains to do on this product.
+
+{{WEBSHOP_GROUNDED_PRODUCT_FACTS}}
+
+Write exactly one concise, natural sentence inside a lowercase
+`<think>...</think>` block. If an exact requested option remains, explain that
+the value is requested, offered here, and not yet selected. Otherwise explain
+that every requested value offered here has already been handled. Mention any
+requested value that is unavailable honestly; do not claim it was satisfied.
+
+Do not choose an alternative action, even when a requested value is unavailable.
+Never search, go back, choose a substitute option, or emit multiple actions.
+Never mention guidance, a context, an instruction, a directive, a supplied
+answer, or copying. Do not use tags named `NEXT ACTION` or `NEXT_ACTION`.
+
+Return exactly two lines and no other text. The first line is the think block.
+The exact lowercase second and final line is:
+{{WEBSHOP_GROUNDED_PRODUCT_ACTION_BLOCK}}
