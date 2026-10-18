@@ -89,11 +89,11 @@ The setup script checks out the pinned [SEED](https://github.com/jinyangwu/SEED)
 The commands below train CDUP on ScienceWorld from the training-split trajectories in `data/train.jsonl`, with the initial Qwen2.5-3B-Instruct checkpoint in `models/qwen` served at `http://127.0.0.1:8000/v1`. The trajectory file has one episode per line, with a `task_description` and a list of `steps`, each recording `prompt`, `observation`, `projected_action`, `next_observation`, and `reward`.
 
 ```bash
-cdup prepare --benchmark scienceworld --trajectories data/train.jsonl --out data/states
+cdup prepare --benchmark scienceworld --trajectories data/train.jsonl --out data/steps
 cdup label --benchmark scienceworld --model qwen \
-  --states data/states/states.jsonl --experience configs/scienceworld_qwen_context.json \
+  --steps data/steps/steps.jsonl --experience configs/scienceworld_qwen_context.json \
   --base-url http://127.0.0.1:8000/v1 --model-name policy --out data/labels
-cdup allocate --states data/states/states.jsonl \
+cdup allocate --steps data/steps/steps.jsonl \
   --targets data/labels/targets.jsonl --method cdup --out data/cdup
 python -m cdup.training.sft --model models/qwen \
   --data data/cdup/visits.jsonl --out checkpoints/scienceworld-cdup

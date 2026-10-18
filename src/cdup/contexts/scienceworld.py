@@ -82,7 +82,7 @@ def family_from_task_description(task_description: str) -> str:
 
 
 def parse_prompt(prompt: str) -> Dict[str, Any]:
-    """Extract the prompt-visible fields a state-specific paragraph may use."""
+    """Extract the prompt-visible fields a step-specific paragraph may use."""
     task_match = _TASK_RE.search(prompt)
     if not task_match:
         raise ValueError("prompt has no task line")
@@ -485,8 +485,8 @@ def _listed(objects: List[str], names: List[List[Any]]) -> List[str]:
     return [obj for obj in objects if obj in wanted]
 
 
-def render_state_paragraph(parsed: Dict[str, Any], fs: Dict[str, Any]) -> str:
-    """State-specific lines from prompt-visible fields and the family digest."""
+def render_step_paragraph(parsed: Dict[str, Any], fs: Dict[str, Any]) -> str:
+    """Step-specific lines from prompt-visible fields and the family digest."""
     family = parsed["family"]
     objects = parsed["objects"]
     room = parsed["room"]
@@ -595,12 +595,12 @@ def inventory_items(prompt: str) -> List[str]:
     return items
 
 
-def render_state_paragraph_inventory(
+def render_step_paragraph_inventory(
     parsed: Dict[str, Any], fs: Dict[str, Any], prompt: str
 ) -> str:
-    """State paragraph with the inventory rule (the Qwen context).
+    """Step paragraph with the inventory rule (the Qwen context).
 
-    Differs from ``render_state_paragraph`` on the find families only:
+    Differs from ``render_step_paragraph`` on the find families only:
 
     * the focused thing is the first visible focus reply, not the last focus
       action, and the carry lines name that thing;
@@ -612,7 +612,7 @@ def render_state_paragraph_inventory(
     """
     family = parsed["family"]
     if family not in FIND_KIND:
-        return render_state_paragraph(parsed, fs)
+        return render_step_paragraph(parsed, fs)
     kind = FIND_KIND[family]
     objects = parsed["objects"]
     room = parsed["room"]
@@ -729,7 +729,7 @@ def render_base(prompt, digest):
     return (
         render_family_section(parsed["family"], families)
         + "\n\n"
-        + render_state_paragraph(parsed, family_view(parsed["family"], families))
+        + render_step_paragraph(parsed, family_view(parsed["family"], families))
     )
 
 
@@ -749,7 +749,7 @@ def render_context(prompt, digest, model, *, prefix=None):
     return (
         render_family_section(parsed["family"], families, inventory_rule=True)
         + "\n\n"
-        + render_state_paragraph_inventory(
+        + render_step_paragraph_inventory(
             parsed, family_view(parsed["family"], families), prompt
         )
     )

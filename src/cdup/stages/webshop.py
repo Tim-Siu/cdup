@@ -3,7 +3,7 @@
 The module has the interface requested from the stage-segmentation agent
 (``docs/stage_discovery_prompt.txt``): ``STAGE_ORDERS`` and
 ``classify_prefix``. ``action_stage`` reports stages that are entered by an
-action rather than observed in a later decision state, such as the purchase.
+action rather than observed in a later decision step, such as the purchase.
 """
 
 import ast
@@ -19,7 +19,7 @@ STAGE_ORDERS = {
         "purchase",
     )
 }
-# Balanced sampling groups decision states by the visible page, so option
+# Balanced sampling groups decision steps by the visible page, so option
 # selection and purchase decisions share the product-page stage.
 BALANCED_STAGES = {"option_selected": "product_page"}
 NAVIGATION = {
@@ -78,7 +78,7 @@ def _is_option_click(page, action):
 
 
 def classify_prefix(task, observation, available_actions, history):
-    """Stage of a decision state from its visible page and completed steps."""
+    """Stage of a decision step from its visible page and completed steps."""
     del task, observation
     option_selected = False
     for event in history:

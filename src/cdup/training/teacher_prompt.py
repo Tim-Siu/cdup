@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build teacher inputs for fixed-state OPD without altering sampled tokens."""
+"""Build teacher inputs for fixed-step OPD without altering sampled tokens."""
 
 from __future__ import annotations
 

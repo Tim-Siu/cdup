@@ -11,7 +11,7 @@ def _rank(value, seed, group):
 
 def _validate(ids, total):
     if not ids or len(ids) != len(set(ids)):
-        raise ValueError("State IDs must be nonempty and unique")
+        raise ValueError("Step IDs must be nonempty and unique")
     if not isinstance(total, int) or total < len(ids):
         raise ValueError("Budget must preserve every row")
 
@@ -54,7 +54,7 @@ def matched_random(ids, selected, counts, seed=17):
     yes = [i for i, flag in enumerate(selected) if flag]
     no = [i for i, flag in enumerate(selected) if not flag]
     if len(yes) > len(no):
-        raise ValueError("Not enough non-bottleneck states for disjoint random control")
+        raise ValueError("Not enough non-bottleneck steps for disjoint random control")
     rng = random.Random(seed)
     pseudo = rng.sample(no, len(yes))
     rng.shuffle(yes)
@@ -67,7 +67,7 @@ def matched_random(ids, selected, counts, seed=17):
 
 
 def loss_weights(uniform_counts, upsampled_counts):
-    """Per-state loss weights that give uniform visits the upsampled total weight."""
+    """Per-step loss weights that give uniform visits the upsampled total weight."""
     if len(uniform_counts) != len(upsampled_counts) or min(uniform_counts) < 1:
         raise ValueError("Invalid visit counts")
     if sum(uniform_counts) != sum(upsampled_counts):

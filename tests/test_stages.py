@@ -108,15 +108,15 @@ def _find_episode(last_action):
     return dict(episode_key="find-1", task_description=task, steps=steps)
 
 
-def test_move_issued_is_reached_by_an_action_and_holds_no_state():
-    states, report = prepare([_find_episode("move bird to red box")], "scienceworld")
-    assert [s["stage"] for s in states] == ["search", "focus", "pick_up", "box_room"]
+def test_move_issued_is_reached_by_an_action_and_holds_no_step():
+    steps, report = prepare([_find_episode("move bird to red box")], "scienceworld")
+    assert [s["stage"] for s in steps] == ["search", "focus", "pick_up", "box_room"]
     assert report["find"]["reach"] == [1, 1, 1, 1, 1]
     _, report = prepare([_find_episode("look around")], "scienceworld")
     assert report["find"]["reach"] == [1, 1, 1, 1, 0]
 
 
-def test_lifespan_states_follow_the_find_bottleneck_stage():
+def test_lifespan_steps_follow_the_find_bottleneck_stage():
     lifespan = dict(
         episode_key="life-1",
         task_description="Your task is to find the animal with the longest life span, then the shortest.",
@@ -141,9 +141,9 @@ def test_lifespan_states_follow_the_find_bottleneck_stage():
         if i:  # Only one of ten find episodes reaches the focus stage.
             ep["steps"] = ep["steps"][:1]
             ep["steps"][0]["reward"] = 0
-    states, report = prepare(finds + [lifespan], "scienceworld", threshold=0.2)
+    steps, report = prepare(finds + [lifespan], "scienceworld", threshold=0.2)
     assert report["find"]["bottleneck"] == 1
     assert report["lifespan"]["bottleneck"] == 1
-    assert [s["bottleneck"] for s in states if s["family"] == "lifespan"] == [False, True]
+    assert [s["bottleneck"] for s in steps if s["family"] == "lifespan"] == [False, True]
     _, report = prepare(finds + [lifespan], "scienceworld", threshold=0.05)
     assert report["lifespan"]["bottleneck"] is None

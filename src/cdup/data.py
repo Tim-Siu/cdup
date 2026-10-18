@@ -1,4 +1,4 @@
-"""Turn complete deployment trajectories into ordinary states and stage censuses."""
+"""Turn complete deployment trajectories into ordinary steps and stage censuses."""
 
 from collections import Counter
 import re
@@ -8,7 +8,7 @@ from .sampling import bottleneck
 CLASSIFIERS = {"webshop": webshop, "scienceworld": scienceworld}
 
 
-def state_id(episode, step):
+def step_id(episode, step):
     if "episode_key" in episode:
         return f"{episode['episode_key']}:s{step}"
     if "webshop_task_instance_id" in episode:
@@ -46,7 +46,7 @@ def normalized_step(step, index, benchmark=None):
 
 
 def _stage_labels(episode, benchmark):
-    """Stage of every decision state and the furthest stage the episode reached."""
+    """Stage of every decision step and the furthest stage the episode reached."""
     steps = episode["steps"]
     if benchmark == "alfworld":
         return [{"stage": "interaction"} for _ in steps], "household", ("interaction",), 0
@@ -73,7 +73,7 @@ def _stage_labels(episode, benchmark):
 
 def prepare(episodes, benchmark, *, threshold=0.1):
     """Census uses every episode, independently of later target retention."""
-    states, counts, denominators, orders = [], {}, Counter(), {}
+    rows, counts, denominators, orders = [], {}, Counter(), {}
     classifier = CLASSIFIERS.get(benchmark)
     balanced_stages = getattr(classifier, "BALANCED_STAGES", {})
     for ep in episodes:
@@ -89,9 +89,9 @@ def prepare(episodes, benchmark, *, threshold=0.1):
         prefix = []
         for i, (step, label) in enumerate(zip(steps, labels)):
             prompt = step["prompt"] if "prompt" in step else step["observation"]
-            states.append(
+            rows.append(
                 dict(
-                    state_id=state_id(ep, i),
+                    step_id=step_id(ep, i),
                     prompt=prompt,
                     family=family,
                     stage=label["stage"],
@@ -113,10 +113,10 @@ def prepare(episodes, benchmark, *, threshold=0.1):
                     )
                 }
             )
-    ids = [s["state_id"] for s in states]
+    ids = [s["step_id"] for s in rows]
     if len(ids) != len(set(ids)):
         raise ValueError(
-            "Duplicate state IDs across trajectories; assign unique episode_key values"
+            "Duplicate step IDs across trajectories; assign unique episode_key values"
         )
     cutoffs = {f: bottleneck(counts[f], denominators[f], threshold) for f in orders}
     for family, leader in getattr(classifier, "FOLLOWS", {}).items():
@@ -126,12 +126,12 @@ def prepare(episodes, benchmark, *, threshold=0.1):
             cutoffs[family] = (
                 orders[family].index(stage) if stage in orders[family] else None
             )
-    for state in states:
-        cutoff, order = cutoffs[state["family"]], orders[state["family"]]
-        state["bottleneck"] = (
+    for row in rows:
+        cutoff, order = cutoffs[row["family"]], orders[row["family"]]
+        row["bottleneck"] = (
             cutoff is not None
-            and state["stage"] is not None
-            and order.index(state["stage"]) >= cutoff
+            and row["stage"] is not None
+            and order.index(row["stage"]) >= cutoff
         )
     report = {
         f: dict(
@@ -142,29 +142,29 @@ def prepare(episodes, benchmark, *, threshold=0.1):
         )
         for f in orders
     }
-    return states, report
+    return rows, report
 
 
-def sample_states(states, count, seed=17):
-    """One hashed state per episode, then a global uniform hash sample."""
+def sample_steps(rows, count, seed=17):
+    """One hashed step per episode, then a global uniform hash sample."""
     import hashlib
 
     def rank(row):
-        return hashlib.sha256(f"{seed}|{row['state_id']}".encode()).digest()
+        return hashlib.sha256(f"{seed}|{row['step_id']}".encode()).digest()
 
     groups = {}
-    for row in states:
+    for row in rows:
         key = (
-            row["state_id"].rsplit("|step=", 1)[0]
-            if "|step=" in row["state_id"]
-            else row["state_id"].rsplit(":s", 1)[0]
+            row["step_id"].rsplit("|step=", 1)[0]
+            if "|step=" in row["step_id"]
+            else row["step_id"].rsplit(":s", 1)[0]
         )
         groups.setdefault(key, []).append(row)
-    if not len(groups) <= count <= len(states):
+    if not len(groups) <= count <= len(rows):
         raise ValueError("Sample budget cannot cover every episode")
     coverage = [min(rows, key=rank) for _, rows in sorted(groups.items())]
-    selected = {s["state_id"] for s in coverage}
-    remainder = sorted((s for s in states if s["state_id"] not in selected), key=rank)
+    selected = {s["step_id"] for s in coverage}
+    remainder = sorted((s for s in rows if s["step_id"] not in selected), key=rank)
     return sorted(
-        coverage + remainder[: count - len(coverage)], key=lambda s: s["state_id"]
+        coverage + remainder[: count - len(coverage)], key=lambda s: s["step_id"]
     )

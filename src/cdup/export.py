@@ -1,7 +1,7 @@
 """Convert stored interactions to paper training and analysis formats."""
 
 from pathlib import Path
-from .data import state_id
+from .data import step_id
 
 
 def trajectory_targets(episodes):
@@ -21,7 +21,7 @@ def trajectory_targets(episodes):
                 continue
             targets.append(
                 dict(
-                    state_id=state_id(ep, index),
+                    step_id=step_id(ep, index),
                     prompt=prompt,
                     response=response,
                     weight=1.0,
@@ -53,7 +53,7 @@ def write_prefixes(rows, path):
                 teacher_prompt=teacher,
                 ability="agent",
                 reward_model=dict(style="rule", ground_truth=""),
-                extra_info=dict(index=i, state_id=row["state_id"]),
+                extra_info=dict(index=i, step_id=row["step_id"]),
             )
         )
     if not data:

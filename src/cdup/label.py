@@ -11,7 +11,7 @@ META = {
 }
 
 
-def valid_target(benchmark, model, state, response):
+def valid_target(benchmark, model, step, response):
     if benchmark == "scienceworld":
         from .evaluation.scienceworld_env import project_actions
 
@@ -37,16 +37,16 @@ def valid_target(benchmark, model, state, response):
             return False
         from .stages.webshop import actions_from_prompt
 
-        available = actions_from_prompt(state["prompt"])
+        available = actions_from_prompt(step["prompt"])
         return action in available or (
             "search[<your query>]" in available
             and re.fullmatch(r"search\[[^\[\]\n]+\]", action) is not None
         )
-    return action in [a.lower() for a in state["available_actions"]]
+    return action in [a.lower() for a in step["available_actions"]]
 
 
 def generate(
-    states,
+    steps,
     benchmark,
     model,
     *,
@@ -69,12 +69,12 @@ def generate(
         max_retries=2,
     )
 
-    def query(state):
+    def query(step):
         candidates = (
             [
                 dict(
                     name="external",
-                    messages=[dict(role="user", content=state["prompt"])],
+                    messages=[dict(role="user", content=step["prompt"])],
                     acceptance="always",
                     temperature=0.4,
                     max_tokens=512,
@@ -84,9 +84,9 @@ def generate(
             else teacher_candidates(
                 benchmark,
                 model,
-                state["prompt"],
+                step["prompt"],
                 digest=digest,
-                prefix=state.get("prefix"),
+                prefix=step.get("prefix"),
             )
         )
         attempts = []
@@ -101,16 +101,16 @@ def generate(
             response = result.choices[0].message.content
             if not isinstance(response, str) or not response.strip():
                 raise ValueError("Teacher returned an empty response")
-            accepted = accepts(state["prompt"], response, candidate)
+            accepted = accepts(step["prompt"], response, candidate)
             attempts.append(
                 dict(candidate=candidate["name"], response=response, accepted=accepted)
             )
             if accepted:
                 break
-        valid = accepted and valid_target(benchmark, model, state, response)
+        valid = accepted and valid_target(benchmark, model, step, response)
         return dict(
-            state_id=state["state_id"],
-            prompt=state["prompt"],
+            step_id=step["step_id"],
+            prompt=step["prompt"],
             response=response,
             teacher_messages=candidate["messages"],
             accepted=valid,
@@ -119,4 +119,4 @@ def generate(
         )
 
     with ThreadPoolExecutor(max_workers=workers) as executor:
-        return list(executor.map(query, states))
+        return list(executor.map(query, steps))

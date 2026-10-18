@@ -49,9 +49,9 @@ def test_offline_label_preserves_ordinary_prompt(monkeypatch):
     monkeypatch.setitem(
         sys.modules, "openai", SimpleNamespace(OpenAI=lambda **kwargs: client)
     )
-    state = dict(state_id="one", prompt=prompt, available_actions=["click[red]"])
+    step = dict(step_id="one", prompt=prompt, available_actions=["click[red]"])
     rows = generate(
-        [state],
+        [step],
         "webshop",
         "qwen",
         base_url="http://localhost",

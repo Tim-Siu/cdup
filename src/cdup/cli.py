@@ -11,7 +11,7 @@ def main():
     parser = argparse.ArgumentParser(prog="cdup")
     commands = parser.add_subparsers(dest="command", required=True)
     p = commands.add_parser(
-        "prepare", help="Census complete trajectories and export ordinary states"
+        "prepare", help="Census complete trajectories and export ordinary steps"
     )
     p.add_argument("--trajectories", nargs="+", required=True)
     p.add_argument(
@@ -27,7 +27,7 @@ def main():
     p.add_argument("--trajectories", nargs="+", required=True)
     p.add_argument("--out", required=True)
     p = commands.add_parser("label", help="Generate targets without executing them")
-    p.add_argument("--states", required=True)
+    p.add_argument("--steps", required=True)
     p.add_argument(
         "--benchmark", choices=("alfworld", "webshop", "scienceworld"), required=True
     )
@@ -41,7 +41,7 @@ def main():
     p = commands.add_parser(
         "allocate", help="Allocate training visits over a shared retained target pool"
     )
-    p.add_argument("--states", required=True)
+    p.add_argument("--steps", required=True)
     p.add_argument("--targets", required=True)
     p.add_argument(
         "--method",
@@ -70,10 +70,10 @@ def main():
     p.add_argument("--trajectories", nargs="+", required=True)
     p.add_argument("--out", required=True)
     p = commands.add_parser(
-        "state-prefixes",
-        help="ALFWorld OPCD prefixes on every sampled deployment state",
+        "step-prefixes",
+        help="ALFWorld OPCD prefixes on every sampled deployment step",
     )
-    p.add_argument("--states", required=True)
+    p.add_argument("--steps", required=True)
     p.add_argument("--benchmark", choices=("alfworld",), required=True)
     p.add_argument("--model", choices=("qwen", "llama"), required=True)
     p.add_argument("--out", required=True)
@@ -88,16 +88,16 @@ def main():
         from .data import prepare
 
         episodes = [e for p in args.trajectories for e in read_jsonl(p)]
-        states, report = prepare(
+        steps, report = prepare(
             episodes,
             args.benchmark,
             threshold=args.threshold,
         )
         if args.sample_count:
-            from .data import sample_states
+            from .data import sample_steps
 
-            states = sample_states(states, args.sample_count, args.sampling_seed)
-        write_jsonl(out / "states.jsonl", states)
+            steps = sample_steps(steps, args.sample_count, args.sampling_seed)
+        write_jsonl(out / "steps.jsonl", steps)
         write_json(
             out / "census.json",
             dict(families=report, source_sha256=[sha256(p) for p in args.trajectories]),
@@ -115,7 +115,7 @@ def main():
         if out.exists():
             raise FileExistsError(out)
         rows = generate(
-            read_jsonl(args.states),
+            read_jsonl(args.steps),
             args.benchmark,
             args.model,
             base_url=args.base_url,
@@ -136,9 +136,9 @@ def main():
         write_json(
             out / "audit.json",
             dict(
-                states=len(rows),
+                steps=len(rows),
                 retained=sum(r["accepted"] for r in rows),
-                states_sha256=sha256(args.states),
+                steps_sha256=sha256(args.steps),
                 teacher_model=args.model_name,
                 external_teacher=args.external_teacher,
             ),
@@ -147,19 +147,19 @@ def main():
         from .sampling import uniform, upsample, matched_random, balanced, loss_weights
 
         rows = read_jsonl(args.targets)
-        state_rows = read_jsonl(args.states)
-        by_id = {s["state_id"]: s for s in state_rows}
-        if len(by_id) != len(state_rows):
-            raise ValueError("Duplicate states")
-        ids = [r["state_id"] for r in rows]
-        states = [by_id[i] for i in ids]  # Missing joins fail closed.
-        selected = [s["bottleneck"] for s in states]
+        step_rows = read_jsonl(args.steps)
+        by_id = {s["step_id"]: s for s in step_rows}
+        if len(by_id) != len(step_rows):
+            raise ValueError("Duplicate steps")
+        ids = [r["step_id"] for r in rows]
+        steps = [by_id[i] for i in ids]  # Missing joins fail closed.
+        selected = [s["bottleneck"] for s in steps]
         total = len(rows) * args.visits_per_row
         weights = [1.0] * len(rows)
         if args.method == "uniform":
             counts = uniform(ids, total, args.seed)
         elif args.method == "loss-weighting":
-            # Keep the uniform visits and weight each state's loss by its
+            # Keep the uniform visits and weight each step's loss by its
             # CDUP visits divided by its uniform visits.
             counts = uniform(ids, total, args.seed)
             weights = loss_weights(
@@ -167,7 +167,7 @@ def main():
             )
         elif args.method == "balanced":
             counts = balanced(
-                ids, [s["balanced_stage"] for s in states], total, args.seed
+                ids, [s["balanced_stage"] for s in steps], total, args.seed
             )
         else:
             counts = upsample(ids, selected, total, args.ratio, args.seed)
@@ -197,7 +197,7 @@ def main():
                     n * w for n, w, s in zip(counts, weights, selected) if s
                 ),
                 targets_sha256=sha256(args.targets),
-                states_sha256=sha256(args.states),
+                steps_sha256=sha256(args.steps),
                 counts=dict(zip(ids, counts)),
                 weights=dict(zip(ids, weights)),
             ),
@@ -206,20 +206,20 @@ def main():
         from .export import write_prefixes
 
         write_prefixes(read_jsonl(args.visits), out)
-    elif args.command == "state-prefixes":
+    elif args.command == "step-prefixes":
         from .export import write_prefixes
         from .contexts.api import teacher_candidates
 
-        states = read_jsonl(args.states)
+        steps = read_jsonl(args.steps)
         rows = [
             dict(
-                state_id=s["state_id"],
+                step_id=s["step_id"],
                 prompt=s["prompt"],
                 teacher_messages=teacher_candidates(
                     args.benchmark, args.model, s["prompt"]
                 )[0]["messages"],
             )
-            for s in states
+            for s in steps
         ]
         write_prefixes(rows, out)
     elif args.command == "trajectory-targets":

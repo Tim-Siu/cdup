@@ -23,7 +23,7 @@ def test_offline_pipeline_and_prefix_separation(tmp_path, monkeypatch):
         )
         + "\n"
     )
-    prepared = tmp_path / "states"
+    prepared = tmp_path / "steps"
     invoke(
         monkeypatch,
         "prepare",
@@ -34,10 +34,10 @@ def test_offline_pipeline_and_prefix_separation(tmp_path, monkeypatch):
         "--out",
         prepared,
     )
-    state = json.loads((prepared / "states.jsonl").read_text())
+    step = json.loads((prepared / "steps.jsonl").read_text())
     targets = tmp_path / "targets.jsonl"
     row = dict(
-        state_id=state["state_id"],
+        step_id=step["step_id"],
         prompt=prompt,
         response="<think>Buy.</think><action>click[buy now]</action>",
         teacher_messages=[dict(role="user", content=prompt + "\nexperience")],
@@ -47,8 +47,8 @@ def test_offline_pipeline_and_prefix_separation(tmp_path, monkeypatch):
     invoke(
         monkeypatch,
         "allocate",
-        "--states",
-        prepared / "states.jsonl",
+        "--steps",
+        prepared / "steps.jsonl",
         "--targets",
         targets,
         "--method",
@@ -67,8 +67,8 @@ def test_offline_pipeline_and_prefix_separation(tmp_path, monkeypatch):
     invoke(
         monkeypatch,
         "allocate",
-        "--states",
-        prepared / "states.jsonl",
+        "--steps",
+        prepared / "steps.jsonl",
         "--targets",
         targets,
         "--method",

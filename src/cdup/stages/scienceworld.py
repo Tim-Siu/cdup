@@ -91,7 +91,7 @@ STAGE_ORDERS = {
     FIND: ("search", "focus", "pick_up", "box_room", "move_issued"),
     LIFESPAN: ("search", "focus"),
 }
-# Lifespan states follow the find-task bottleneck when that stage exists for
+# Lifespan steps follow the find-task bottleneck when that stage exists for
 # them: after the first rewarded focus of the two-focus lifespan task.
 FOLLOWS = {LIFESPAN: FIND}
 
@@ -117,7 +117,7 @@ def _stage_after(task: str, observation: str, history: list) -> str:
 
 
 def classify_prefix(task, observation, available_actions, history):
-    """Stage of a decision state from the task, its observation and completed steps."""
+    """Stage of a decision step from the task, its observation and completed steps."""
     del available_actions
     family = family_of(task)
     stage = _stage_after(task, observation, history)
