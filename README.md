@@ -1,7 +1,7 @@
 <h1 align="center">Environment-Free Learning from Agent Trajectories<br>with Bottleneck Upsampling</h1>
 
 <p align="center">
-  <b>Shuyao Xu</b><sup>1,3</sup>&nbsp;&nbsp;
+  <b>Shuyao Xu</b><sup>1,2,3</sup>&nbsp;&nbsp;
   <b>Xinyu Zhu</b><sup>1</sup>&nbsp;&nbsp;
   <b>Wei-Lin Chen</b><sup>1</sup>&nbsp;&nbsp;
   <b>Zhepei Wei</b><sup>1</sup>&nbsp;&nbsp;
@@ -20,7 +20,8 @@
 </p>
 
 <p align="center">
-  <a href="https://arxiv.org/abs/XXXX.XXXXX"><img src="https://img.shields.io/badge/arXiv-XXXX.XXXXX-b31b1b?logo=arxiv&logoColor=white" alt="arXiv"></a>
+  <a href="https://openreview.net/forum?id=Mw3lXYlgYU"><img src="https://img.shields.io/badge/ICLR-2027-8c1515" alt="ICLR 2027"></a>
+  <a href="https://timxsy.com/cdup"><img src="https://img.shields.io/badge/Project-Page-1f6feb" alt="Project page"></a>
   <a href="https://huggingface.co/collections/Tim-Xu/cdup-checkpoints-6acad8e36b97a2fd63b3220a"><img src="https://img.shields.io/badge/Hugging%20Face-Models-ffd21e?logo=huggingface&logoColor=black" alt="Hugging Face models"></a>
   <img src="https://img.shields.io/badge/python-3.12-3776ab?logo=python&logoColor=white" alt="Python 3.12">
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-green" alt="MIT license"></a>
@@ -29,6 +30,10 @@
 <p align="center">
   <img src="assets/teaser.png" width="92%" alt="Overview of CDUP">
 </p>
+
+## News
+
+- **2026-12**: CDUP is accepted to ICLR 2027. The paper is on [OpenReview](https://openreview.net/forum?id=Mw3lXYlgYU), and the project page is at [timxsy.com/cdup](https://timxsy.com/cdup).
 
 ## Abstract
 
@@ -56,7 +61,7 @@ The in-context teacher keeps the experience in its prompt at every step, which m
   <tr><td><b>CDUP (ours)</b></td><td align="center"><b>18.8</b></td><td align="center"><b>10.9</b></td><td align="center"><b>38.3</b></td><td align="center"><b>25.3</b></td></tr>
 </table>
 
-Bottleneck upsampling also improves OPCD and training with an external expert teacher. See the paper for the full results.
+Bottleneck upsampling also improves OPCD and training with an external expert teacher. See the [paper](https://openreview.net/forum?id=Mw3lXYlgYU) for the full results.
 
 ## Models
 
@@ -132,11 +137,12 @@ This serves the checkpoint and runs it on the held-out test tasks. Set `BENCHMAR
 ## Citation
 
 ```bibtex
-@article{xu2026cdup,
-  title   = {Environment-Free Learning from Agent Trajectories with Bottleneck Upsampling},
-  author  = {Xu, Shuyao and Zhu, Xinyu and Chen, Wei-Lin and Wei, Zhepei and Pei, Rongcan and Li, Kunjun and Hu, Tongyan and Hooi, Bryan and Meng, Yu},
-  journal = {arXiv preprint arXiv:XXXX.XXXXX},
-  year    = {2026}
+@inproceedings{xu2027cdup,
+  title     = {Environment-Free Learning from Agent Trajectories with Bottleneck Upsampling},
+  author    = {Xu, Shuyao and Zhu, Xinyu and Chen, Wei-Lin and Wei, Zhepei and Pei, Rongcan and Li, Kunjun and Hu, Tongyan and Hooi, Bryan and Meng, Yu},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year      = {2027},
+  url       = {https://openreview.net/forum?id=Mw3lXYlgYU}
 }
 ```
 
